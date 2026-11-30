@@ -160,33 +160,6 @@
    ],
    "visto_em": "2026-11-09"
   },
-  "camara-de-portel-pa-retifica-edital-de-concurso-publico": {
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-portel-pa-retifica-edital-de-concurso-publico",
-   "orgao": "Câmara de Portel",
-   "uf": "PA",
-   "titulo": "Câmara de Portel - PA retifica edital de concurso público",
-   "vagas": "27 vagas",
-   "salario_max": 4723.31,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Técnico de Informática (1 vaga)"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "R$ 80,00 a R$ 100,00",
-   "prova": "20 de dezembro de 2026",
-   "banca": "Instituto Vicente Nelson",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
-    "PRIMEIRA RETIFICAÇÃO DO EDITAL DE ABERTURA",
-    "RETIFICAÇÃO Nº 001/2026"
-   ],
-   "visto_em": "2026-11-10"
-  },
   "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico": {
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
    "orgao": "Câmara de São Francisco do Sul",
@@ -460,7 +433,7 @@
    "vagas": "5 vagas",
    "salario_max": 8006.38,
    "nivel": "Médio / Técnico / Superior",
-   "inscricao_inicio": "2026-11-30",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-04",
    "cargos_ti": [
     "Assistente Técnico em Tecnologia da Informação de Defensoria, Programador (cadastro reserva)",
@@ -708,7 +681,7 @@
    "vagas": "3 vagas",
    "salario_max": 8340.33,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-11-30",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-22",
    "cargos_ti": [
     "Professor Visitante na área de Computação (2 vagas)"
@@ -724,57 +697,6 @@
     "EDITAL Nº 1225/2026"
    ],
    "visto_em": "2026-11-25"
-  },
-  "ifms-ms-abre-selecao-para-professores-substitutos-no-campus-tres-lagoas": {
-   "url": "https://www.pciconcursos.com.br/noticias/ifms-ms-abre-selecao-para-professores-substitutos-no-campus-tres-lagoas",
-   "orgao": "IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul",
-   "uf": "MS",
-   "titulo": "IFMS - MS abre seleção para professores substitutos no campus Três Lagoas",
-   "vagas": "4 vagas",
-   "salario_max": 9532.33,
-   "nivel": "Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Professor substituto de Informática/Desenvolvimento Web (1 vaga)",
-    "Professor substituto de Informática/Redes de Computadores (1 vaga)"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 50,00",
-   "prova": "11 de dezembro de 2026",
-   "banca": "Central de Seleção do IFMS",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL CAMPUS TRÊS LAGOAS/IFMS Nº 001/206"
-   ],
-   "visto_em": "2026-11-20"
-  },
-  "ifpb-abre-selecao-para-professor-substituto-de-informatica-no-campus-monteiro": {
-   "url": "https://www.pciconcursos.com.br/noticias/ifpb-abre-selecao-para-professor-substituto-de-informatica-no-campus-monteiro",
-   "orgao": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
-   "uf": "PB",
-   "titulo": "IFPB abre seleção para professor substituto de informática no campus Monteiro",
-   "vagas": "1 vaga",
-   "salario_max": 4326.6,
-   "nivel": "Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Professor substituto de Informática (1 vaga)"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 100,00",
-   "prova": "15 a 18 de dezembro de 2026",
-   "banca": "",
-   "site_inscricao": "concursos.ifpb.edu.br",
-   "editais": [
-    "EDITAL Nº 164/2026"
-   ],
-   "visto_em": "2026-11-20"
   },
   "ifpb-pb-abre-selecao-para-professores-formadores-com-cadastro-reserva-em-sape": {
    "url": "https://www.pciconcursos.com.br/noticias/ifpb-pb-abre-selecao-para-professores-formadores-com-cadastro-reserva-em-sape",
@@ -2144,31 +2066,6 @@
    ],
    "visto_em": "2026-11-28"
   },
-  "prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
-   "orgao": "Prefeitura de Rancho Queimado",
-   "uf": "SC",
-   "titulo": "Prefeitura de Rancho Queimado - SC abre processo seletivo para formação de cadastro de reserva",
-   "vagas": "",
-   "salario_max": 5111.16,
-   "nivel": "Fundamental / Médio / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Professor de Informática"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 40,00 a R$ 60,00",
-   "prova": "13 de dezembro de 2026",
-   "banca": "SC Treinamentos",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 20/2026"
-   ],
-   "visto_em": "2026-11-13"
-  },
   "prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo",
    "orgao": "Prefeitura de Ribeirãozinho do Maranhão",
@@ -2456,59 +2353,6 @@
    ],
    "visto_em": "2026-11-20"
   },
-  "prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
-   "orgao": "Prefeitura de Serra Grande",
-   "uf": "PB",
-   "titulo": "Prefeitura de Serra Grande - PB retifica concurso público com vagas para diversos cargos",
-   "vagas": "41 vagas",
-   "salario_max": 3651.0,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Técnico de Informática (1 vaga)"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "R$ 75,00 a R$ 115,00",
-   "prova": "14 de fevereiro de 2027",
-   "banca": "",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL NORMATIVO DE CONCURSO PÚBLICO Nº 001/2026",
-    "EDITAL RETIFICADO DE CONCURSO PÚBLICO Nº 001/2026"
-   ],
-   "visto_em": "2026-11-09"
-  },
-  "prefeitura-de-teodoro-sampaio-sp-abre-processos-seletivos-para-cadastro-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-teodoro-sampaio-sp-abre-processos-seletivos-para-cadastro-reserva",
-   "orgao": "Prefeitura de Teodoro Sampaio",
-   "uf": "SP",
-   "titulo": "Prefeitura de Teodoro Sampaio - SP abre processos seletivos para cadastro reserva",
-   "vagas": "",
-   "salario_max": 3229.78,
-   "nivel": "Fundamental / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-11-29",
-   "cargos_ti": [
-    "Professor de Educação Básica II: Informática, habilitado",
-    "Professor de Educação Básica II: Informática, não habilitado"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 17,75 a R$ 21,75",
-   "prova": "13 de dezembro de 2026",
-   "banca": "",
-   "site_inscricao": "www.klcconcursos.com.br",
-   "editais": [
-    "EDITAL PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026",
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
-   ],
-   "visto_em": "2026-11-24"
-  },
   "prefeitura-e-camara-de-faina-go-reabrem-concurso-publico-com-diversas-vagas": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-faina-go-reabrem-concurso-publico-com-diversas-vagas",
    "orgao": "Prefeitura e Câmara de Faina",
@@ -2732,7 +2576,7 @@
    "vagas": "79 vagas",
    "salario_max": 13753.96,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-11-30",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-28",
    "cargos_ti": [
     "Professor assistente em Ciência da Computação, subárea Computação Gráfica (1 vaga)",
@@ -3100,7 +2944,6 @@
   "camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao": "2026-12-06",
   "camara-de-cuiaba-mt-abre-concurso-publico-com-salarios-de-ate-11629": "2026-11-30",
   "camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561": "2026-12-05",
-  "camara-de-portel-pa-retifica-edital-de-concurso-publico": "2026-11-29",
   "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico": "2026-12-07",
   "camara-de-unai-mg-abre-concurso-publico-com-remuneracao-de-9193": "2026-12-01",
   "cetesb-sp-abre-concursos-publicos-para-diversos-cargos": "2026-12-14",
@@ -3122,8 +2965,6 @@
   "iffar-rs-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior": "2026-12-21",
   "ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao": "2026-12-23",
   "ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica": "2027-01-22",
-  "ifms-ms-abre-selecao-para-professores-substitutos-no-campus-tres-lagoas": "2026-11-29",
-  "ifpb-abre-selecao-para-professor-substituto-de-informatica-no-campus-monteiro": "2026-11-29",
   "ifpb-pb-abre-selecao-para-professores-formadores-com-cadastro-reserva-em-sape": "2026-11-30",
   "ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-porto-alegre": "2026-12-02",
   "ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos": "2027-01-04",
@@ -3178,7 +3019,6 @@
   "prefeitura-de-parintins-am-abre-selecao-com-vagas-para-diversos-niveis-e-salarios-de-ate-5130": "2026-12-07",
   "prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500": "2027-01-15",
   "prefeitura-de-patis-mg-abre-concurso-publico-com-salarios-de-ate-13500": "2026-12-30",
-  "prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva": "2026-11-29",
   "prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo": "2026-12-01",
   "prefeitura-de-rio-claro-rj-abre-processo-seletivo-para-diversos-niveis-com-salarios-de-ate-3170": "2026-12-16",
   "prefeitura-de-sales-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva": "2026-12-01",
@@ -3190,8 +3030,6 @@
   "prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos": "2027-02-10",
   "prefeitura-de-sao-jose-do-inhacora-rs-abre-concurso-para-diversos-niveis-de-escolaridade": "2026-11-30",
   "prefeitura-de-sede-nova-rs-abre-concurso-publico-e-processo-seletivo-com-diversas-vagas": "2026-12-18",
-  "prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos": "2026-11-29",
-  "prefeitura-de-teodoro-sampaio-sp-abre-processos-seletivos-para-cadastro-reserva": "2026-11-29",
   "prefeitura-e-camara-de-faina-go-reabrem-concurso-publico-com-diversas-vagas": "2026-12-03",
   "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354": "2026-12-14",
   "sead-ma-abre-concurso-publico-com-salarios-de-ate-14950": "2027-01-29",
