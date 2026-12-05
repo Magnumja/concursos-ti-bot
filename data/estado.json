@@ -577,16 +577,16 @@
    ],
    "visto_em": "2026-12-04"
   },
-  "fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos": {
-   "url": "https://www.pciconcursos.com.br/noticias/fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos",
+  "fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370": {
+   "url": "https://www.pciconcursos.com.br/noticias/fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370",
    "orgao": "Fundação Escola Técnica Liberato Salzano Vieira da Cunha",
    "uf": "RS",
-   "titulo": "Fundação Escola Técnica Liberato Salzano Vieira da Cunha - RS abre concurso público para diversos cargos",
+   "titulo": "Fundação Liberato Salzano - RS abre concurso com salários de até R$ 10.370,94",
    "vagas": "34 vagas",
    "salario_max": 10370.94,
    "nivel": "Médio / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-08",
+   "inscricao_fim": "2026-12-18",
    "cargos_ti": [
     "Professor de Ciência da Computação (1 vaga)"
    ],
@@ -598,9 +598,11 @@
    "banca": "",
    "site_inscricao": "www.legalleconcursos.com.br",
    "editais": [
-    "EDITAL DE ABERTURA - CONCURSO PÚBLICO 001/2026"
+    "EDITAL DE ABERTURA - CONCURSO PÚBLICO 001/2026",
+    "RETIFICAÇÃO Nº 001/2026 - CONCURSO PÚBLICO Nº 001/2026",
+    "RETIFICAÇÃO Nº 002/2026 - CONCURSO PÚBLICO Nº 001/2026"
    ],
-   "visto_em": "2026-11-10"
+   "visto_em": "2026-12-05"
   },
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": {
    "url": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas",
@@ -941,6 +943,36 @@
     "AVISO DE RECONVOCAÇÃO Nº 01/2026"
    ],
    "visto_em": "2026-12-04"
+  },
+  "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487": {
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
+   "orgao": "Prefeitura de Lages",
+   "uf": "SC",
+   "titulo": "Município de Lages - SC abre processo seletivo com salários de até R$ 21.487,18",
+   "vagas": "44 vagas",
+   "salario_max": 21487.18,
+   "nivel": "Fundamental / Médio / Superior",
+   "inscricao_inicio": "2026-12-07",
+   "inscricao_fim": "2027-01-14",
+   "cargos_ti": [
+    "Analista de Sistemas de Tecnologia da Informação",
+    "Analista de Redes e Comunicação de Dados",
+    "Assistente de Tecnologia da Informação"
+   ],
+   "perfis": [
+    "dev",
+    "infra",
+    "dados",
+    "geral"
+   ],
+   "taxa": "R$ 90,00 a R$ 120,00",
+   "prova": "",
+   "banca": "Instituto Brasileiro de Administração Municipal (IBAM)",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 005/2026"
+   ],
+   "visto_em": "2026-12-05"
   },
   "municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
@@ -1413,6 +1445,34 @@
    ],
    "visto_em": "2026-11-09"
   },
+  "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "orgao": "Prefeitura de Guiratinga",
+   "uf": "MT",
+   "titulo": "Prefeitura de Guiratinga - MT abre dois concursos públicos com 45 vagas em diversas áreas",
+   "vagas": "45 vagas",
+   "salario_max": 9578.01,
+   "nivel": "Fundamental / Médio / Superior",
+   "inscricao_inicio": "2026-12-10",
+   "inscricao_fim": "2027-01-20",
+   "cargos_ti": [
+    "Técnico em Informática (1 vaga)",
+    "Analista de Sistemas (1 vaga)"
+   ],
+   "perfis": [
+    "suporte",
+    "dev"
+   ],
+   "taxa": "R$ 75,00 a R$ 120,00",
+   "prova": "9 de março de 2027",
+   "banca": "Selecon",
+   "site_inscricao": "www.selecon.org.br",
+   "editais": [
+    "EDITAL Nº 002/2026",
+    "EDITAL Nº 01/2026"
+   ],
+   "visto_em": "2026-12-05"
+  },
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
    "orgao": "Prefeitura de Gurjão",
@@ -1488,6 +1548,31 @@
    ],
    "visto_em": "2026-11-24"
   },
+  "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362",
+   "orgao": "Prefeitura de Imbuia",
+   "uf": "SC",
+   "titulo": "Prefeitura de Imbuia - SC abre concurso com 11 vagas e salários de até R$ 7.362,28",
+   "vagas": "11 vagas",
+   "salario_max": 7362.28,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-04",
+   "cargos_ti": [
+    "Técnico em Informática (cadastro de reserva)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "R$ 50,00 a R$ 90,00",
+   "prova": "17 de janeiro de 2027",
+   "banca": "SC Treinamentos",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+   ],
+   "visto_em": "2026-12-05"
+  },
   "prefeitura-de-inubia-paulista-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-cargos": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-inubia-paulista-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-cargos",
    "orgao": "Prefeitura de Inúbia Paulista",
@@ -1539,16 +1624,16 @@
    ],
    "visto_em": "2026-12-03"
   },
-  "prefeitura-de-italva-rj-abre-concurso-publico-com-salarios-de-ate-12132": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-publico-com-salarios-de-ate-12132",
+  "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
    "orgao": "Prefeitura de Italva",
    "uf": "RJ",
-   "titulo": "Prefeitura de Italva - RJ abre concurso público com salários de até R$ 12.132,37",
+   "titulo": "Prefeitura de Italva - RJ abre concurso com salários de até R$ 12.132,37",
    "vagas": "137 vagas",
    "salario_max": 12132.37,
    "nivel": "Médio / Técnico / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-16",
+   "inscricao_fim": "2026-12-29",
    "cargos_ti": [
     "Analista de Sistemas (1 vaga)"
    ],
@@ -1556,13 +1641,13 @@
     "dev"
    ],
    "taxa": "R$ 80,00 a R$ 120,00",
-   "prova": "24 de janeiro de 2027",
+   "prova": "14 de fevereiro de 2027",
    "banca": "Instituto Ação",
    "site_inscricao": "",
    "editais": [
     "EDITAL DE ABERTURA Nº 01/2026"
    ],
-   "visto_em": "2026-11-14"
+   "visto_em": "2026-12-05"
   },
   "prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847",
@@ -1905,6 +1990,33 @@
    ],
    "visto_em": "2026-11-28"
   },
+  "prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil",
+   "orgao": "Prefeitura do Município de Pinhais",
+   "uf": "PR",
+   "titulo": "Prefeitura de Pinhais - PR abre três novos concursos públicos com salários iniciais de até R$ 21 mil",
+   "vagas": "47 vagas",
+   "salario_max": 21415.26,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "2026-12-07",
+   "inscricao_fim": "2027-01-07",
+   "cargos_ti": [
+    "Técnico em Informática (1 vaga)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "R$ 100,00 a R$ 150,00",
+   "prova": "24 de janeiro de 2027",
+   "banca": "Fundação FAFIPA",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01.004/2026",
+    "EDITAL DE ABERTURA Nº 01.002/2026",
+    "EDITAL DE ABERTURA Nº 01.003/2026"
+   ],
+   "visto_em": "2026-12-05"
+  },
   "prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746",
    "orgao": "Prefeitura de Porto Belo",
@@ -2111,6 +2223,31 @@
    ],
    "visto_em": "2026-11-09"
   },
+  "prefeitura-de-santo-augusto-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-augusto-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+   "orgao": "Prefeitura de Santo Augusto",
+   "uf": "RS",
+   "titulo": "Prefeitura de Santo Augusto - RS abre processo seletivo para cadastro reserva em diversas áreas",
+   "vagas": "",
+   "salario_max": 5251.48,
+   "nivel": "Fundamental / Médio / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-11",
+   "cargos_ti": [
+    "Professor III: Informática"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 10/2026"
+   ],
+   "visto_em": "2026-12-05"
+  },
   "prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
    "orgao": "Prefeitura de São José do Divino",
@@ -2212,6 +2349,57 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "visto_em": "2026-12-03"
+  },
+  "prefeitura-de-tupa-sp-abre-processo-seletivo-para-o-setor-da-educacao-com-diversas-vagas-para-cadastro-reserva": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tupa-sp-abre-processo-seletivo-para-o-setor-da-educacao-com-diversas-vagas-para-cadastro-reserva",
+   "orgao": "Prefeitura da Estância Turística de Tupã",
+   "uf": "SP",
+   "titulo": "Prefeitura de Tupã - SP abre processo seletivo para o setor da educação com diversas vagas para cadastro reserva",
+   "vagas": "",
+   "salario_max": 5136.99,
+   "nivel": "Médio / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-13",
+   "cargos_ti": [
+    "Professor de Informática",
+    "Instrutor de Informática"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 45,00 a R$ 65,00",
+   "prova": "27 de dezembro de 2026",
+   "banca": "Instituto IBEPP",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 02/2026"
+   ],
+   "visto_em": "2026-12-05"
+  },
+  "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos",
+   "orgao": "Prefeitura de Urubici",
+   "uf": "SC",
+   "titulo": "Prefeitura de Urubici - SC abre processo seletivo para cadastro reserva em diversos cargos",
+   "vagas": "",
+   "salario_max": 5370.24,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-02",
+   "cargos_ti": [
+    "Técnico de Tecnologia da Informação"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 40,00 a R$ 60,00",
+   "prova": "17 de janeiro de 2027",
+   "banca": "Acesse Concursos",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "visto_em": "2026-12-05"
   },
   "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354": {
    "url": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
@@ -2484,6 +2672,32 @@
    ],
    "visto_em": "2026-11-09"
   },
+  "ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil": {
+   "url": "https://www.pciconcursos.com.br/noticias/ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil",
+   "orgao": "UFDPar - Universidade Federal do Delta do Parnaíba",
+   "uf": "PI",
+   "titulo": "UFDPar - PI abre concurso para professor com salário de R$ 14,9 mil",
+   "vagas": "4 vagas",
+   "salario_max": 13753.96,
+   "nivel": "Superior",
+   "inscricao_inicio": "2026-12-07",
+   "inscricao_fim": "2027-01-06",
+   "cargos_ti": [
+    "Professor do Magistério Superior na área de Inteligência Artificial (1 vaga)",
+    "Professor do Magistério Superior na área de Ciência da Computação (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 332,22",
+   "prova": "31 de janeiro de 2027",
+   "banca": "Central de Serviços da UFDPar",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 29"
+   ],
+   "visto_em": "2026-12-05"
+  },
   "ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753": {
    "url": "https://www.pciconcursos.com.br/noticias/ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753",
    "orgao": "UFLA - Universidade Federal de Lavras",
@@ -2753,6 +2967,7 @@
   }
  },
  "ignorados": {
+  "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva": "2027-01-15",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009": "2026-12-27",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-72-vagas-e-salarios-de-ate-13-mil": "2026-12-27",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941": "2027-01-05",
@@ -2787,6 +3002,7 @@
   "famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil": "2026-12-08",
   "fsvc-ba-abre-processo-seletivo-para-diversos-cargos-na-area-da-saude": "2026-12-11",
   "fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos": "2026-12-08",
+  "fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370": "2026-12-18",
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": "2026-12-28",
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-para-niveis-medio-tecnico-e-superior": "2026-12-28",
   "fundhas-sp-abre-concurso-publico-com-20-vagas-e-cadastro-reserva-em-diversas-areas-de-atuacao": "2026-12-28",
@@ -2803,6 +3019,7 @@
   "ipam-de-porto-velho-ro-abre-concurso-publico-com-salarios-de-ate-5000": "2026-12-07",
   "iprejun-de-jundiai-sp-abre-concurso-publico-com-salarios-de-ate-15123": "2026-12-15",
   "marinha-do-brasil-ms-abre-vaga-para-oficial-da-reserva-na-area-de-informatica-em-ladario": "2026-12-18",
+  "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487": "2027-01-14",
   "municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva": "2026-12-26",
   "policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505": "2026-12-14",
   "prefeitura-de-aguas-de-chapeco-sc-abre-processo-seletivo-para-a-area-da-educacao": "2026-12-09",
@@ -2821,11 +3038,14 @@
   "prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069": "2026-12-28",
   "prefeitura-de-estiva-gerbi-sp-abre-processo-seletivo-para-area-da-educacao": "2026-12-07",
   "prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540": "2026-12-15",
+  "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": "2027-01-20",
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": "2027-01-07",
   "prefeitura-de-ibicoara-ba-abre-selecao-com-407-vagas-para-diversos-cargos": "2026-12-09",
   "prefeitura-de-iepe-sp-abre-concurso-com-salarios-de-ate-6520": "2026-12-20",
+  "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": "2027-01-04",
   "prefeitura-de-inubia-paulista-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-cargos": "2026-12-16",
   "prefeitura-de-ipecaeta-ba-abre-selecao-com-156-vagas-na-educacao": "2026-12-09",
+  "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": "2026-12-29",
   "prefeitura-de-italva-rj-abre-concurso-publico-com-salarios-de-ate-12132": "2026-12-16",
   "prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847": "2027-02-15",
   "prefeitura-de-jandira-sp-abre-concurso-publico-com-salarios-de-ate-6812": "2027-01-04",
@@ -2842,6 +3062,7 @@
   "prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520": "2026-12-21",
   "prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500": "2027-01-15",
   "prefeitura-de-patis-mg-abre-concurso-publico-com-salarios-de-ate-13500": "2026-12-30",
+  "prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil": "2027-01-07",
   "prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746": "2027-01-04",
   "prefeitura-de-ribeirao-das-neves-mg-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-4-4-mil": "2026-12-13",
   "prefeitura-de-rio-claro-rj-abre-processo-seletivo-para-diversos-niveis-com-salarios-de-ate-3170": "2026-12-16",
@@ -2850,10 +3071,13 @@
   "prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas": "2027-01-14",
   "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-ate-7497": "2026-12-08",
   "prefeitura-de-santana-dos-montes-mg-abre-concurso-publico-com-salarios-de-ate-20418": "2027-01-21",
+  "prefeitura-de-santo-augusto-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas": "2026-12-11",
   "prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos": "2027-02-10",
   "prefeitura-de-sede-nova-rs-abre-concurso-publico-e-processo-seletivo-com-diversas-vagas": "2026-12-18",
   "prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": "2027-01-04",
   "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
+  "prefeitura-de-tupa-sp-abre-processo-seletivo-para-o-setor-da-educacao-com-diversas-vagas-para-cadastro-reserva": "2026-12-13",
+  "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
   "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354": "2026-12-14",
   "sead-ma-abre-concurso-publico-com-salarios-de-ate-14950": "2027-01-29",
   "seec-rn-abre-processo-seletivo-para-professores-da-educacao-profissional": "2026-12-09",
@@ -2864,6 +3088,7 @@
   "uerj-abre-concurso-publico-para-professor-adjunto-de-ciencia-da-computacao": "2027-01-31",
   "uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades": "2026-12-13",
   "ufabc-sp-abre-concurso-publico-para-professores": "2027-01-28",
+  "ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil": "2027-01-06",
   "ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753": "2027-01-04",
   "ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior": "2027-01-10",
   "ufra-pa-abre-concurso-publico-para-professores-do-magisterio-superior": "2026-12-18",
