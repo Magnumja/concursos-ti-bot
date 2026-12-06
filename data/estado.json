@@ -120,7 +120,7 @@
    "vagas": "20 vagas",
    "salario_max": 10055.18,
    "nivel": "Médio / Técnico / Superior",
-   "inscricao_inicio": "2026-12-06",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-06",
    "cargos_ti": [
     "Técnico em Informática (1 vaga e cadastro reserva)",
@@ -138,31 +138,6 @@
     "EDITAL DE ABERTURA Nº 01.001/2026"
    ],
    "visto_em": "2026-12-02"
-  },
-  "camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561": {
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
-   "orgao": "Câmara de Petrolina",
-   "uf": "PE",
-   "titulo": "Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
-   "vagas": "17 vagas",
-   "salario_max": 8561.42,
-   "nivel": "Médio / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-05",
-   "cargos_ti": [
-    "Tecnologia da Informação (1 vaga)"
-   ],
-   "perfis": [
-    "geral"
-   ],
-   "taxa": "R$ 120,00 a R$ 140,00",
-   "prova": "17 de janeiro de 2027",
-   "banca": "Idecan",
-   "site_inscricao": "www.idecan.org.br",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "visto_em": "2026-11-09"
   },
   "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico": {
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
@@ -2984,7 +2959,6 @@
   "camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao": "2026-12-06",
   "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060": "2027-01-04",
   "camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas": "2027-01-06",
-  "camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561": "2026-12-05",
   "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico": "2026-12-07",
   "camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664": "2027-02-04",
   "cetesb-sp-abre-concursos-publicos-para-diversos-cargos": "2026-12-14",
