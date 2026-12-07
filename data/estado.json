@@ -60,31 +60,6 @@
    ],
    "visto_em": "2026-11-12"
   },
-  "camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao": {
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao",
-   "orgao": "Câmara de Carapicuíba",
-   "uf": "SP",
-   "titulo": "Câmara de Carapicuíba - SP abre concurso público para Oficial de Manutenção e Técnico em Tecnologia da Informação",
-   "vagas": "2 vagas",
-   "salario_max": 5295.09,
-   "nivel": "Médio / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-06",
-   "cargos_ti": [
-    "Técnico em Tecnologia da Informação (1 vaga)"
-   ],
-   "perfis": [
-    "geral"
-   ],
-   "taxa": "R$ 20,34 a R$ 26,23",
-   "prova": "17 de janeiro de 2027",
-   "banca": "Instituto ISET",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DO CONCURSO PÚBLICO CMC Nº 02"
-   ],
-   "visto_em": "2026-11-13"
-  },
   "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060": {
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060",
    "orgao": "Câmara de Osasco",
@@ -927,7 +902,7 @@
    "vagas": "44 vagas",
    "salario_max": 21487.18,
    "nivel": "Fundamental / Médio / Superior",
-   "inscricao_inicio": "2026-12-07",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-14",
    "cargos_ti": [
     "Analista de Sistemas de Tecnologia da Informação",
@@ -1026,35 +1001,6 @@
    ],
    "visto_em": "2026-11-19"
   },
-  "prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva",
-   "orgao": "Prefeitura de Altair",
-   "uf": "SP",
-   "titulo": "Prefeitura de Altair - SP abre três editais com 41 vagas e cadastro reserva",
-   "vagas": "41 vagas",
-   "salario_max": 11000.0,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-06",
-   "cargos_ti": [
-    "Professor Educação Básica II Informática (cadastro reserva)",
-    "Analista de Sistemas (cadastro reserva)"
-   ],
-   "perfis": [
-    "docencia",
-    "dev"
-   ],
-   "taxa": "R$ 40,00 a R$ 80,00",
-   "prova": "27 de dezembro de 2026",
-   "banca": "Instituto IBEPP",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 03/2026"
-   ],
-   "visto_em": "2026-11-24"
-  },
   "prefeitura-de-anchieta-es-abre-concurso-publico-com-salarios-de-ate-7362": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-publico-com-salarios-de-ate-7362",
    "orgao": "Prefeitura de Anchieta",
@@ -1080,64 +1026,6 @@
     "EDITAL DE ABERTURA Nº 002/2026"
    ],
    "visto_em": "2026-11-09"
-  },
-  "prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas",
-   "orgao": "Prefeitura de Araranguá",
-   "uf": "SC",
-   "titulo": "Prefeitura de Araranguá - SC abre processos seletivos para diferentes áreas",
-   "vagas": "",
-   "salario_max": 11219.13,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-06",
-   "cargos_ti": [
-    "Técnico de Informática"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "R$ 65,00 a R$ 120,00",
-   "prova": "20 de dezembro de 2026",
-   "banca": "Instituto Legalle",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO 004/2026 EDUCAÇÃO",
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO 003/2026 ADMINISTRAÇÃO"
-   ],
-   "visto_em": "2026-11-17"
-  },
-  "prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
-   "orgao": "Prefeitura de Araripina",
-   "uf": "PE",
-   "titulo": "Prefeitura de Araripina - PE abre 1.099 vagas em processos seletivos",
-   "vagas": "1099 vagas",
-   "salario_max": 16100.0,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-06",
-   "cargos_ti": [
-    "Técnico em Informática (1 vaga)",
-    "Auxiliar de Informática (1 vaga)"
-   ],
-   "perfis": [
-    "suporte",
-    "geral"
-   ],
-   "taxa": "",
-   "prova": "",
-   "banca": "Administração e Infraestrutura",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 002/2026",
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 003/2026",
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 004/2026",
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 005/2026",
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 006/2026",
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 007/2026"
-   ],
-   "visto_em": "2026-11-22"
   },
   "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881",
@@ -1456,7 +1344,7 @@
    "vagas": "42 vagas",
    "salario_max": 14000.0,
    "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "2026-12-07",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-07",
    "cargos_ti": [
     "Analista de Tecnologia da Informação (1 vaga)"
@@ -1973,7 +1861,7 @@
    "vagas": "47 vagas",
    "salario_max": 21415.26,
    "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "2026-12-07",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-07",
    "cargos_ti": [
     "Técnico em Informática (1 vaga)"
@@ -2655,7 +2543,7 @@
    "vagas": "4 vagas",
    "salario_max": 13753.96,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-07",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-06",
    "cargos_ti": [
     "Professor do Magistério Superior na área de Inteligência Artificial (1 vaga)",
@@ -2944,7 +2832,6 @@
  "ignorados": {
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva": "2027-01-15",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009": "2026-12-27",
-  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-72-vagas-e-salarios-de-ate-13-mil": "2026-12-27",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941": "2027-01-05",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-23-vagas-e-cadastro-reserva": "2027-01-03",
   "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-abrem-concurso-com-58-vagas-e-cadastro-reserva": "2027-01-07",
@@ -2956,7 +2843,6 @@
  "enviados": {
   "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao": "2026-12-17",
   "banestes-es-abre-concurso-publico-para-cargos-de-nivel-superior": "2026-12-11",
-  "camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao": "2026-12-06",
   "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060": "2027-01-04",
   "camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas": "2027-01-06",
   "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico": "2026-12-07",
@@ -2997,10 +2883,7 @@
   "municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva": "2026-12-26",
   "policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505": "2026-12-14",
   "prefeitura-de-aguas-de-chapeco-sc-abre-processo-seletivo-para-a-area-da-educacao": "2026-12-09",
-  "prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva": "2026-12-06",
   "prefeitura-de-anchieta-es-abre-concurso-publico-com-salarios-de-ate-7362": "2026-12-14",
-  "prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas": "2026-12-06",
-  "prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos": "2026-12-06",
   "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": "2026-12-10",
   "prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio": "2026-12-09",
   "prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao": "2026-12-09",
