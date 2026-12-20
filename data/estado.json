@@ -783,6 +783,32 @@
    ],
    "visto_em": "2026-11-17"
   },
+  "ifg-go-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-formosa": {
+   "url": "https://www.pciconcursos.com.br/noticias/ifg-go-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-formosa",
+   "orgao": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
+   "uf": "GO",
+   "titulo": "IFG - GO abre processo seletivo com 5 vagas para professor substituto em Formosa",
+   "vagas": "5 vagas",
+   "salario_max": 8340.33,
+   "nivel": "Superior",
+   "inscricao_inicio": "2026-12-23",
+   "inscricao_fim": "2027-02-01",
+   "cargos_ti": [
+    "Professor substituto de Ciência da Computação / Metodologia e Técnicas da Computação (1 vaga reservada a candidatos negros)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 40,00",
+   "prova": "16 de fevereiro de 2027",
+   "banca": "IFG",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 26",
+    "COMUNICADO IMPORTANTE - PAGAMENTO DA TAXA DE INSCRIÇÃO"
+   ],
+   "visto_em": "2026-12-20"
+  },
   "ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica": {
    "url": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
    "orgao": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
@@ -1439,7 +1465,7 @@
    "orgao": "Prefeitura de Chapadão do Lageado",
    "uf": "SC",
    "titulo": "Prefeitura de Chapadão do Lageado - SC abre processo seletivo com salários de até R$ 21.291,71",
-   "vagas": "9 vagas",
+   "vagas": "21 vagas",
    "salario_max": 21291.71,
    "nivel": "Fundamental / Médio / Técnico / Superior",
    "inscricao_inicio": "",
@@ -2939,6 +2965,31 @@
    ],
    "visto_em": "2026-12-05"
   },
+  "prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao",
+   "orgao": "Prefeitura de Virgem da Lapa",
+   "uf": "MG",
+   "titulo": "Prefeitura de Virgem da Lapa - MG abre processo seletivo com 103 vagas na educação",
+   "vagas": "103 vagas",
+   "salario_max": 5130.66,
+   "nivel": "Fundamental / Médio / Superior",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2027-01-05",
+   "cargos_ti": [
+    "Professor de educação básica, anos iniciais, informática (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "17 de janeiro de 2027",
+   "banca": "SEI Consultoria e Assessoria Educacional",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "visto_em": "2026-12-20"
+  },
   "prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
    "orgao": "Prefeitura de Nova Mamoré e Câmara de Nova Mamoré",
@@ -3309,7 +3360,7 @@
    "orgao": "UFGD - Universidade Federal da Grande Dourados",
    "uf": "MS",
    "titulo": "UFGD - MS abre seleção para professor substituto com salários de até R$ 8,3 mil",
-   "vagas": "15 vagas",
+   "vagas": "16 vagas",
    "salario_max": 8340.33,
    "nivel": "Superior",
    "inscricao_inicio": "",
@@ -3873,6 +3924,7 @@
   "iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas": "2027-01-18",
   "ifg-go-abre-concurso-publico-com-63-vagas-para-professores-ebtt": "2027-01-14",
   "ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao": "2026-12-23",
+  "ifg-go-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-formosa": "2027-02-01",
   "ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica": "2027-01-22",
   "ifrj-retifica-processo-seletivo-com-96-vagas-para-professor-substituto": "2027-01-15",
   "ifrj-rj-abre-processo-seletivo-com-98-vagas-para-professor-substituto": "2027-01-15",
@@ -3959,6 +4011,7 @@
   "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
   "prefeitura-de-tenente-portela-rs-abre-selecao-para-diversos-cargos-na-educacao": "2026-12-23",
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
+  "prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao": "2027-01-05",
   "prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas": "2027-01-15",
   "prefeitura-e-camara-de-vera-cruz-rs-abrem-concurso-com-30-vagas-e-salarios-de-ate-8487": "2027-01-07",
   "scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis": "2027-01-15",
