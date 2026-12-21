@@ -9,7 +9,7 @@
    "salario_max": 2500.0,
    "nivel": "Médio / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2027-01-18",
+   "inscricao_fim": "2027-01-21",
    "cargos_ti": [
     "Assistente em Tecnologia da Informação (1 vaga)"
    ],
@@ -629,7 +629,7 @@
    "vagas": "28 vagas",
    "salario_max": 5215.39,
    "nivel": "Médio / Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-02-04",
    "cargos_ti": [
     "Técnico de Tecnologia da Informação (2 vagas)",
@@ -842,7 +842,7 @@
    "vagas": "96 vagas",
    "salario_max": 8340.33,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-15",
    "cargos_ti": [
     "Professor substituto, código BF/S-02, Belford Roxo, Computação (1 vaga)",
@@ -896,6 +896,32 @@
     "EDITAL Nº 59"
    ],
    "visto_em": "2026-12-09"
+  },
+  "ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-farroupilha": {
+   "url": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-farroupilha",
+   "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+   "uf": "RS",
+   "titulo": "IFRS - RS abre seleção para professores substitutos no Campus Farroupilha",
+   "vagas": "2 vagas",
+   "salario_max": 8340.33,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-17",
+   "cargos_ti": [
+    "Professor substituto de Informática (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "16 de fevereiro de 2027",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL RETIFICADO Nº 52/2026",
+    "RETIFICAÇÃO DE EDITAL Nº 20/2026"
+   ],
+   "visto_em": "2026-12-21"
   },
   "ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos": {
    "url": "https://www.pciconcursos.com.br/noticias/ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -952,16 +978,16 @@
    ],
    "visto_em": "2026-11-24"
   },
-  "ima-sc-abre-concurso-publico-com-salarios-de-ate-12300": {
-   "url": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
+  "ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura": {
+   "url": "https://www.pciconcursos.com.br/noticias/ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura",
    "orgao": "IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
    "uf": "SC",
-   "titulo": "IMA - SC abre concurso público com salários de até R$ 12.300,00",
+   "titulo": "IMA - SC suspende inscrições do concurso e anuncia reabertura",
    "vagas": "18 vagas",
    "salario_max": 12300.0,
    "nivel": "Técnico / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-21",
+   "inscricao_fim": "2027-01-11",
    "cargos_ti": [
     "Técnico em Informática (1 vaga)",
     "Analista de Informática (5 vagas)"
@@ -977,9 +1003,11 @@
    "editais": [
     "EDITAL Nº 001/2026",
     "ERRATA Nº 01",
-    "ERRATA Nº 02"
+    "ERRATA Nº 02",
+    "ERRATA Nº 03 - SUSPENSÃO TEMPORÁRIA E REABERTURA DAS INSCRIÇÕES",
+    "COMUNICADO OFICIAL Nº 02 - NOVO PRAZO DE INSCRIÇÕES"
    ],
-   "visto_em": "2026-12-16"
+   "visto_em": "2026-12-21"
   },
   "ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos": {
    "url": "https://www.pciconcursos.com.br/noticias/ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos",
@@ -1360,6 +1388,31 @@
    ],
    "visto_em": "2026-12-16"
   },
+  "prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas",
+   "orgao": "Prefeitura de Campo Formoso",
+   "uf": "BA",
+   "titulo": "Prefeitura de Campo Formoso - BA abre processo seletivo com 1.257 vagas em diversas áreas",
+   "vagas": "1.257 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-22",
+   "cargos_ti": [
+    "Monitor de Informática (1 vaga)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
+   ],
+   "visto_em": "2026-12-21"
+  },
   "prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
    "orgao": "Prefeitura de Campos do Jordão",
@@ -1409,31 +1462,6 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "visto_em": "2026-12-11"
-  },
-  "prefeitura-de-canoinhas-sc-abre-processo-seletivo-para-profissionais-da-educacao": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canoinhas-sc-abre-processo-seletivo-para-profissionais-da-educacao",
-   "orgao": "Prefeitura de Canoinhas",
-   "uf": "SC",
-   "titulo": "Prefeitura de Canoinhas - SC abre processo seletivo para profissionais da educação",
-   "vagas": "",
-   "salario_max": 5130.63,
-   "nivel": "Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-20",
-   "cargos_ti": [
-    "Instrutor de Informática"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 50,00 a R$ 60,00",
-   "prova": "10 de janeiro de 2027",
-   "banca": "Legalle Concursos",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 009/2026"
-   ],
-   "visto_em": "2026-12-10"
   },
   "prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva",
@@ -1699,13 +1727,13 @@
    ],
    "visto_em": "2026-12-05"
   },
-  "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
+  "prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
    "orgao": "Prefeitura de Gurjão",
    "uf": "PB",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 40 vagas e salários de até R$ 14.000,00",
+   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
    "vagas": "42 vagas",
-   "salario_max": 14000.0,
+   "salario_max": 6400.0,
    "nivel": "Fundamental / Médio / Técnico / Superior",
    "inscricao_inicio": "",
    "inscricao_fim": "2027-01-07",
@@ -1720,9 +1748,11 @@
    "banca": "",
    "site_inscricao": "www.objetivas.com.br",
    "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
+    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
+    "RETIFICAÇÃO Nº 001-A/2026",
+    "EDITAL Nº 001/2026 - VERSÃO CONSOLIDADA"
    ],
-   "visto_em": "2026-11-24"
+   "visto_em": "2026-12-21"
   },
   "prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis",
@@ -1774,31 +1804,6 @@
     "PRORROGAÇÃO - PROCESSO SELETIVO SIMPLIFICADO Nº 009/2026"
    ],
    "visto_em": "2026-12-15"
-  },
-  "prefeitura-de-iepe-sp-abre-concurso-com-salarios-de-ate-6520": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iepe-sp-abre-concurso-com-salarios-de-ate-6520",
-   "orgao": "Prefeitura de Iepê",
-   "uf": "SP",
-   "titulo": "Prefeitura de Iepê - SP abre concurso com salários de até R$ 6.520,36",
-   "vagas": "5 vagas",
-   "salario_max": 6520.36,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-20",
-   "cargos_ti": [
-    "Técnico(a) de Informática (cadastro reserva)"
-   ],
-   "perfis": [
-    "geral"
-   ],
-   "taxa": "R$ 60,00 a R$ 120,00",
-   "prova": "24 de janeiro de 2027",
-   "banca": "",
-   "site_inscricao": "www.consesp.com.br",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
-   ],
-   "visto_em": "2026-11-24"
   },
   "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362",
@@ -2111,31 +2116,6 @@
    ],
    "visto_em": "2026-11-26"
   },
-  "prefeitura-de-mineiros-do-tiete-sp-abre-processo-seletivo-para-professores-de-nivel-superior": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mineiros-do-tiete-sp-abre-processo-seletivo-para-professores-de-nivel-superior",
-   "orgao": "Prefeitura de Mineiros do Tietê",
-   "uf": "SP",
-   "titulo": "Prefeitura de Mineiros do Tietê - SP abre processo seletivo para professores de nível superior",
-   "vagas": "",
-   "salario_max": 21.47,
-   "nivel": "Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-20",
-   "cargos_ti": [
-    "Professor de Educação Básica II (PEB II) Informática Educacional"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 60,00",
-   "prova": "10 de janeiro de 2027",
-   "banca": "Consesp",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
-   ],
-   "visto_em": "2026-12-10"
-  },
   "prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas",
    "orgao": "Prefeitura de Moreilândia",
@@ -2302,7 +2282,7 @@
    "vagas": "301 vagas",
    "salario_max": 4750.0,
    "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-21",
    "cargos_ti": [
     "Instrutor de Informática, Zona Rural e Zona Urbana (3 vagas)",
@@ -2373,31 +2353,6 @@
     "1ª RETIFICAÇÃO"
    ],
    "visto_em": "2026-11-28"
-  },
-  "prefeitura-de-pederneiras-sp-abre-processo-seletivo-para-professores-temporarios": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pederneiras-sp-abre-processo-seletivo-para-professores-temporarios",
-   "orgao": "Prefeitura de Pederneiras",
-   "uf": "SP",
-   "titulo": "Prefeitura de Pederneiras - SP abre processo seletivo para professores temporários",
-   "vagas": "",
-   "salario_max": 3847.98,
-   "nivel": "Médio / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-20",
-   "cargos_ti": [
-    "P.E.B.E. Informática Temporário"
-   ],
-   "perfis": [
-    "geral"
-   ],
-   "taxa": "R$ 90,00",
-   "prova": "",
-   "banca": "Centro Educacional de Pesquisa e Assessoria São Francisco (CEPASF)",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 003/2026"
-   ],
-   "visto_em": "2026-12-08"
   },
   "prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955",
@@ -2784,6 +2739,36 @@
    ],
    "visto_em": "2026-12-19"
   },
+  "prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo",
+   "orgao": "Prefeitura de Sede Nova",
+   "uf": "RS",
+   "titulo": "Prefeitura de Sede Nova - RS prorroga inscrições de concurso público e processo seletivo",
+   "vagas": "45 vagas",
+   "salario_max": 9339.29,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-18",
+   "cargos_ti": [
+    "Professor de Computação (1 vaga e cadastro reserva)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 70,00 a R$ 140,00",
+   "prova": "28 de fevereiro de 2027",
+   "banca": "Fundatec",
+   "site_inscricao": "www.fundatec.org.br",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
+    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 06/2026",
+    "EDITAL Nº 03/2026 - PRORROGAÇÃO DO CONCURSO PÚBLICO Nº 01/2026",
+    "EDITAL Nº 03/2026 - PRORROGAÇÃO DO PROCESSO SELETIVO PÚBLICO Nº 06/2026",
+    "EDITAL CONSOLIDADO - CONCURSO PÚBLICO Nº 01/2026",
+    "EDITAL CONSOLIDADO - PROCESSO SELETIVO PÚBLICO Nº 06/2026"
+   ],
+   "visto_em": "2026-12-21"
+  },
   "prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
    "orgao": "Prefeitura de Silvânia",
@@ -2973,7 +2958,7 @@
    "vagas": "103 vagas",
    "salario_max": 5130.66,
    "nivel": "Fundamental / Médio / Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-05",
    "cargos_ti": [
     "Professor de educação básica, anos iniciais, informática (1 vaga)"
@@ -3338,7 +3323,7 @@
    "vagas": "1 vaga",
    "salario_max": 6157.29,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-14",
    "cargos_ti": [
     "Professor Substituto de Sistemas de Computação (1 vaga)"
@@ -3694,7 +3679,7 @@
    "vagas": "23 vagas",
    "salario_max": 8340.33,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-21",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-10",
    "cargos_ti": [
     "Professor substituto na área de Sistemas de Informação, Desenvolvimento de Sistemas e Engenharia de Software (1 vaga)"
@@ -3850,31 +3835,6 @@
     "EDITAL Nº 067/2026"
    ],
    "visto_em": "2026-11-27"
-  },
-  "utfpr-abre-processo-seletivo-para-professores-substitutos-no-campus-dois-vizinhos": {
-   "url": "https://www.pciconcursos.com.br/noticias/utfpr-abre-processo-seletivo-para-professores-substitutos-no-campus-dois-vizinhos",
-   "orgao": "UTFPR - Universidade Tecnológica Federal do Paraná",
-   "uf": "PR",
-   "titulo": "UTFPR abre processo seletivo para professores substitutos no campus Dois Vizinhos",
-   "vagas": "2 vagas",
-   "salario_max": 8340.33,
-   "nivel": "Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-20",
-   "cargos_ti": [
-    "Professor Substituto de Ciência da Computação/Engenharia de Software (1 vaga)"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 99,00 a R$ 118,00",
-   "prova": "1º de fevereiro de 2027",
-   "banca": "",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE ABERTURA PROCESSO SELETIVO Nº 003/2026"
-   ],
-   "visto_em": "2026-11-19"
   }
  },
  "ignorados": {
@@ -3891,7 +3851,7 @@
   "https://www.pciconcursos.com.br/noticias/usp-sp-abre-10-novos-concursos-publicos-para-diversos-cargos": "2027-01-07"
  },
  "enviados": {
-  "camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas": "2027-01-18",
+  "camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas": "2027-01-21",
   "camara-de-itaperuna-rj-anuncia-concurso-com-salarios-de-ate-6155": "2027-02-05",
   "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060": "2027-01-04",
   "camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas": "2027-01-06",
@@ -3929,9 +3889,11 @@
   "ifrj-retifica-processo-seletivo-com-96-vagas-para-professor-substituto": "2027-01-15",
   "ifrj-rj-abre-processo-seletivo-com-98-vagas-para-professor-substituto": "2027-01-15",
   "ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica": "2027-01-20",
+  "ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-farroupilha": "2027-01-17",
   "ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos": "2027-01-04",
   "ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340": "2027-01-05",
   "ima-sc-abre-concurso-publico-com-salarios-de-ate-12300": "2026-12-21",
+  "ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura": "2027-01-11",
   "ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos": "2026-12-22",
   "ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vagas": "2026-12-21",
   "municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil": "2026-12-27",
@@ -3947,9 +3909,9 @@
   "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330": "2026-12-27",
   "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-para-diversos-cargos-nas-areas-de-educacao-saude-e-operacional": "2026-12-27",
   "prefeitura-de-borborema-sp-abre-concurso-com-29-vagas": "2027-01-18",
+  "prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas": "2026-12-22",
   "prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172": "2026-12-25",
   "prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493": "2027-01-11",
-  "prefeitura-de-canoinhas-sc-abre-processo-seletivo-para-profissionais-da-educacao": "2026-12-20",
   "prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva": "2026-12-25",
   "prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291": "2026-12-23",
   "prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil": "2027-03-02",
@@ -3961,9 +3923,9 @@
   "prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": "2027-01-20",
   "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": "2027-01-20",
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": "2027-01-07",
+  "prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": "2027-01-07",
   "prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis": "2026-12-30",
   "prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas": "2026-12-21",
-  "prefeitura-de-iepe-sp-abre-concurso-com-salarios-de-ate-6520": "2026-12-20",
   "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": "2027-01-04",
   "prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva": "2027-01-03",
   "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": "2026-12-29",
@@ -3977,7 +3939,6 @@
   "prefeitura-de-lagoinha-sp-abre-processo-seletivo-para-professores-de-diversos-niveis-de-escolaridade": "2026-12-22",
   "prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas": "2027-01-06",
   "prefeitura-de-matos-costa-sc-abre-selecao-com-salarios-de-ate-5529": "2026-12-23",
-  "prefeitura-de-mineiros-do-tiete-sp-abre-processo-seletivo-para-professores-de-nivel-superior": "2026-12-20",
   "prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas": "2026-12-28",
   "prefeitura-de-muqui-es-retoma-concurso-publico-para-cargos-de-todos-os-niveis": "2026-12-21",
   "prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979": "2027-01-04",
@@ -3988,7 +3949,6 @@
   "prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520": "2026-12-21",
   "prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500": "2027-01-15",
   "prefeitura-de-patis-mg-abre-concurso-publico-com-salarios-de-ate-13500": "2026-12-30",
-  "prefeitura-de-pederneiras-sp-abre-processo-seletivo-para-professores-temporarios": "2026-12-20",
   "prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955": "2027-01-13",
   "prefeitura-de-pequi-mg-abre-processo-seletivo-com-37-vagas-para-a-educacao": "2027-01-07",
   "prefeitura-de-pereiras-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-com-salarios-de-ate-4046": "2027-01-06",
@@ -4004,6 +3964,7 @@
   "prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos": "2027-02-10",
   "prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas": "2027-01-22",
   "prefeitura-de-sao-vicente-do-sul-rs-abre-selecao-para-profissionais-da-educacao-com-28-vagas-e-cadastro-reserva": "2026-12-28",
+  "prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo": "2027-01-18",
   "prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva": "2027-03-04",
   "prefeitura-de-sombrio-sc-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5792": "2027-01-06",
   "prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842": "2027-02-12",
@@ -4047,7 +4008,6 @@
   "uscs-sp-abre-concurso-publico-para-cadastro-reserva-de-professores-em-diversas-areas-de-graduacao": "2027-01-07",
   "usp-sp-abre-6-concursos-publicos-para-o-cargo-de-professor-titular-em-diversas-areas": "2027-07-05",
   "usp-sp-abre-concurso-publico-para-o-cargo-de-professor-titular-na-area-de-sistemas-de-computacao": "2027-01-08",
-  "usp-sp-abre-concurso-publico-para-professor-doutor-em-sistemas-de-informacao": "2027-01-11",
-  "utfpr-abre-processo-seletivo-para-professores-substitutos-no-campus-dois-vizinhos": "2026-12-20"
+  "usp-sp-abre-concurso-publico-para-professor-doutor-em-sistemas-de-informacao": "2027-01-11"
  }
 }
