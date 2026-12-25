@@ -1150,7 +1150,7 @@
    "orgao": "Prefeitura de Lages",
    "uf": "SC",
    "titulo": "Município de Lages - SC abre processo seletivo com salários de até R$ 21.487,18",
-   "vagas": "44 vagas",
+   "vagas": "43 vagas",
    "salario_max": 21487.18,
    "nivel": "Fundamental / Médio / Superior",
    "inscricao_inicio": "",
@@ -1385,6 +1385,31 @@
     "EXTRATO OFICIAL - EDITAL DE SELEÇÃO DE PESSOAL Nº 93/2026"
    ],
    "visto_em": "2026-12-22"
+  },
+  "prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao",
+   "orgao": "Prefeitura de Boa Vista",
+   "uf": "RR",
+   "titulo": "Prefeitura de Boa Vista - RR abre processo seletivo com 1.835 vagas na Educação",
+   "vagas": "1835 vagas",
+   "salario_max": 5130.63,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-31",
+   "cargos_ti": [
+    "Técnico em Informática (2 vagas)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "",
+   "prova": "14 de janeiro de 2027",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
+   ],
+   "visto_em": "2026-12-25"
   },
   "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330",
@@ -3231,12 +3256,12 @@
    ],
    "visto_em": "2026-12-18"
   },
-  "uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi": {
-   "url": "https://www.pciconcursos.com.br/noticias/uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi",
+  "uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino": {
+   "url": "https://www.pciconcursos.com.br/noticias/uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino",
    "orgao": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro",
    "uf": "RJ",
-   "titulo": "UENF - RJ abre seleção com 46 vagas para bolsistas de apoio ao ensino em diversos campi",
-   "vagas": "46 vagas",
+   "titulo": "UENF - RJ retifica seleção com 48 vagas para bolsistas de apoio ao ensino",
+   "vagas": "48 vagas",
    "salario_max": 4000.0,
    "nivel": "Superior",
    "inscricao_inicio": "",
@@ -3254,9 +3279,11 @@
    "site_inscricao": "",
    "editais": [
     "EDITAL Nº 2026/21",
-    "EDITAL Nº 2026/22"
+    "EDITAL Nº 2026/22",
+    "ERRATA Nº 1 - EDITAL 2026/21",
+    "ERRATA Nº 2 - EDITAL 2026/21"
    ],
-   "visto_em": "2026-12-24"
+   "visto_em": "2026-12-25"
   },
   "uenp-pr-abre-57-vagas-para-professor-de-ensino-superior": {
    "url": "https://www.pciconcursos.com.br/noticias/uenp-pr-abre-57-vagas-para-professor-de-ensino-superior",
@@ -3336,32 +3363,6 @@
     "EDITAL - UERJ 224 PROFESSOR ADJUNTO CIÊNCIA DA COMPUTAÇÃO"
    ],
    "visto_em": "2026-11-09"
-  },
-  "uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades": {
-   "url": "https://www.pciconcursos.com.br/noticias/uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades",
-   "orgao": "UERR - Universidade Estadual de Roraima",
-   "uf": "RR",
-   "titulo": "UERR - RR abre seleção para professores temporários em diversas áreas e cidades",
-   "vagas": "",
-   "salario_max": 123.91,
-   "nivel": "Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-24",
-   "cargos_ti": [
-    "Professor de Ciência da Computação"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 100,00",
-   "prova": "",
-   "banca": "",
-   "site_inscricao": "cpc.uerr.edu.br",
-   "editais": [
-    "EDITAL Nº 68/2026",
-    "RETIFICAÇÃO DO EDITAL Nº 68/2026"
-   ],
-   "visto_em": "2026-12-16"
   },
   "ufabc-sp-abre-concurso-publico-para-professores": {
    "url": "https://www.pciconcursos.com.br/noticias/ufabc-sp-abre-concurso-publico-para-professores",
@@ -3549,6 +3550,50 @@
     "EDITAL Nº 400"
    ],
    "visto_em": "2026-12-11"
+  },
+  "ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi": {
+   "url": "https://www.pciconcursos.com.br/noticias/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi",
+   "orgao": "UFMT - Universidade Federal de Mato Grosso",
+   "uf": "MT",
+   "titulo": "UFMT - MT reabre inscrições de concurso público com 112 vagas para professores em 5 campi",
+   "vagas": "112 vagas",
+   "salario_max": 14288.85,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-17",
+   "cargos_ti": [
+    "Professor de Teoria da Computação, curso de Engenharia de Software (2 vagas)",
+    "Professor de Engenharia de Software, curso de Engenharia de Software (6 vagas)",
+    "Professor de Sistemas de Computação, curso de Engenharia de Software (2 vagas)",
+    "Professor de Processamento de Imagens e Visão Computacional, curso de Engenharia de Software (1 vaga)",
+    "Professor de Processamento de Imagens e Visão Computacional, curso de Inteligência Artificial (1 vaga)",
+    "Professor de Engenharia de Software, curso de Inteligência Artificial (1 vaga)",
+    "Professor de Computação de Alto Desempenho e Sistemas Distribuídos (1 vaga)",
+    "Professor de Banco de Dados e Ciência de Dados (2 vagas)",
+    "Professor de Inteligência Artificial e Aprendizado de Máquina (2 vagas)",
+    "Professor de Sistemas de Computação (1 vaga)",
+    "Professor de Teoria da Computação (1 vaga)",
+    "Professor de Ciência da Computação (6 vagas)",
+    "Professor de Ciência da Computação, Teoria da Computação (2 vagas)",
+    "Professor de Ciência da Computação, Engenharia de Software (5 vagas)",
+    "Professor de Ciência da Computação, Sistema de Computação (2 vagas)",
+    "Professor de Ciência da Computação, Processamento de Imagens e Visão Computacional (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 200,00",
+   "prova": "21 de fevereiro de 2027",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL RETIFICADO Nº 002/2026",
+    "RETIFICAÇÃO DE EDITAL",
+    "RETIFICAÇÃO Nº 4/2026",
+    "RETIFICAÇÃO Nº 5/2026 AO EDITAL Nº 2/2026",
+    "EDITAL DE RETIFICAÇÃO Nº 6/PROGEP/UFMT/2026"
+   ],
+   "visto_em": "2026-12-25"
   },
   "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais": {
    "url": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
@@ -4081,6 +4126,7 @@
   "prefeitura-de-balneario-rincao-sc-abre-concurso-para-15-vagas-e-cadastro-reserva": "2027-01-20",
   "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": "2027-01-07",
   "prefeitura-de-boa-vista-do-sul-rs-abre-processo-seletivo-para-professores": "2027-01-05",
+  "prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao": "2026-12-31",
   "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330": "2026-12-27",
   "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-para-diversos-cargos-nas-areas-de-educacao-saude-e-operacional": "2026-12-27",
   "prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade": "2027-01-08",
@@ -4161,10 +4207,10 @@
   "trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios": "2027-02-12",
   "uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais": "2027-03-04",
   "uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi": "2027-01-08",
+  "uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino": "2027-01-08",
   "uenp-pr-abre-57-vagas-para-professor-de-ensino-superior": "2027-02-11",
   "uenp-pr-abre-concurso-com-20-vagas-para-professores-de-ensino-superior": "2027-03-10",
   "uerj-abre-concurso-publico-para-professor-adjunto-de-ciencia-da-computacao": "2027-01-31",
-  "uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades": "2026-12-24",
   "ufabc-sp-abre-concurso-publico-para-professores": "2027-01-28",
   "ufcg-pb-abre-processo-seletivo-para-professor-substituto-em-pombal": "2027-01-11",
   "ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil": "2027-01-06",
@@ -4172,6 +4218,7 @@
   "ufgd-ms-abre-selecao-para-professor-substituto-com-salarios-de-ate-8-3-mil": "2027-01-15",
   "ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753": "2027-01-04",
   "ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a": "2027-01-06",
+  "ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi": "2027-01-17",
   "ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior": "2027-01-10",
   "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais": "2027-01-03",
   "ufopa-pa-retifica-concurso-publico-para-46-vagas-no-magisterio-superior": "2027-01-10",
