@@ -232,6 +232,31 @@
    ],
    "visto_em": "2026-12-02"
   },
+  "cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores": {
+   "url": "https://www.pciconcursos.com.br/noticias/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores",
+   "orgao": "CBMRR - Corpo de Bombeiros Militar de Roraima",
+   "uf": "RR",
+   "titulo": "CBMRR - RR abre processo seletivo com 59 vagas para instrutores e professores",
+   "vagas": "59 vagas",
+   "salario_max": 60.0,
+   "nivel": "Superior",
+   "inscricao_inicio": "2026-12-31",
+   "inscricao_fim": "2027-01-13",
+   "cargos_ti": [
+    "Instrutor ou professor de Informática (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 30/2026"
+   ],
+   "visto_em": "2026-12-26"
+  },
   "cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388": {
    "url": "https://www.pciconcursos.com.br/noticias/cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388",
    "orgao": "CDHU - Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo",
@@ -346,6 +371,93 @@
     "INSTRUÇÕES ESPECÍFICAS PARA O EXAME DE ADMISSÃO AO ESTÁGIO DE ADAPTAÇÃO À GRADUAÇÃO DE SARGENTO DA AERONÁUTICA DO ANO DE 2028"
    ],
    "visto_em": "2026-12-16"
+  },
+  "comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias": {
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias",
+   "orgao": "Marinha do Brasil",
+   "uf": "RJ",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG/ES abre seleção com 358 vagas temporárias",
+   "vagas": "358 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de Dados (14 vagas)"
+   ],
+   "perfis": [
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "",
+   "banca": "Com1ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 08/2026"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios": {
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "orgao": "Com1ºDN - Comando do 1º Distrito Naval",
+   "uf": "RJ/MG",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG prorroga seleção para oficiais temporários",
+   "vagas": "181 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática - Banco de Dados (Rio de Janeiro/RJ - 1 vaga)",
+    "Informática - Infraestrutura (Rio de Janeiro/RJ - 4 vagas)",
+    "Informática - Desenvolvimento de Sistemas (Rio de Janeiro/RJ - 7 vagas)",
+    "Informática - Infraestrutura (São Pedro da Aldeia/RJ - 1 vaga)",
+    "Engenharia de Sistemas de Computação (Rio de Janeiro/RJ - 1 vaga)"
+   ],
+   "perfis": [
+    "dados",
+    "infra",
+    "dev",
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "Com1ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÃO Nº 04/2026 (OFICIAIS-RM2-MD)",
+    "AVISO DE CONVOCAÇÃO Nº 05/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 04/2026 (OFICIAIS-RM2-MD) - VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 05/2026 (OFICIAIS-RM2) - VERSÃO ATUALIZADA",
+    "NOTA INFORMATIVA Nº 13/2026 - PRORROGAÇÃO DOS AVISOS 04 E 05",
+    "NOTA INFORMATIVA Nº 19/2026 - INCLUSÃO E ACRÉSCIMO DE VAGAS"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico": {
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico",
+   "orgao": "Com8ºDN - Comando do 8º Distrito Naval",
+   "uf": "SP",
+   "titulo": "Comando do 8º Distrito Naval - SP abre seleção para o Serviço Militar Voluntário com 9 vagas de nível médio técnico",
+   "vagas": "9 vagas",
+   "salario_max": null,
+   "nivel": "Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de Dados, em São Paulo (SP) (1 vaga)"
+   ],
+   "perfis": [
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "14 de março de 2027",
+   "banca": "Com8ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2026"
+   ],
+   "visto_em": "2026-12-26"
   },
   "confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior": {
    "url": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -1113,6 +1225,257 @@
    ],
    "visto_em": "2026-12-24"
   },
+  "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
+   "orgao": "Comando do 2º Distrito Naval da Marinha do Brasil",
+   "uf": "BA",
+   "titulo": "Marinha do Brasil - 2º Distrito Naval prorroga inscrições para 24 vagas de oficiais temporários na Bahia",
+   "vagas": "24 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática (1 vaga)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "www.marinha.mil.br/com2dn",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 2/2026 (OFICIAIS-RM2 DEMAIS ÁREAS)",
+    "AVISO DE CONVOCAÇÃO Nº 2/2026 - ALTERAÇÃO 2",
+    "ANEXO I - CALENDÁRIO DE EVENTOS - ALTERAÇÃO 2",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2 - MÉDICOS) - ALTERAÇÃO 2",
+    "ANEXO I - CALENDÁRIO DE EVENTOS - MÉDICOS - ALTERAÇÃO 2"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "orgao": "Marinha do Brasil - Comando do 4º Distrito Naval",
+   "uf": "Nacional",
+   "titulo": "Marinha do Brasil - 4º Distrito Naval prorroga seleção para oficiais temporários com 26 vagas",
+   "vagas": "26 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática (2 vagas - Belém/PA)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "Comando do 4º Distrito Naval",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2) - RETIFICADO",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD) - RETIFICADO"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+   "orgao": "Comando do 7º Distrito Naval da Marinha do Brasil",
+   "uf": "Nacional",
+   "titulo": "Marinha do Brasil - 7º Distrito Naval prorroga processo seletivo para 18 vagas de oficiais temporários",
+   "vagas": "18 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática - Brasília/DF (3 vagas)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "areadocandidato.marinha.mil.br",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2)",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 04 RETIFICAÇÃO DO AVISO DE CONVOCAÇÃO",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 05 PRORROGAÇÃO DAS INSCRIÇÕES",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 06 ALTERAÇÃO DE VAGAS",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 07 ALTERAÇÃO DO CALENDÁRIO DE EVENTOS",
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 VERSÃO RETIFICADA"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+   "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+   "uf": "SP",
+   "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+   "vagas": "39 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática, São Paulo - SP (1 vaga)",
+    "Engenharia de Sistemas de Computação, Iperó - SP (1 vaga)",
+    "Engenharia de Sistemas de Computação, São Paulo - SP (1 vaga)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "Comando do 8º Distrito Naval",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 02 ACRÉSCIMO DE VAGA",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 01 RETIFICAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 03/2026 PRORROGAÇÃO",
+    "AVISO Nº 03/2026 NOTA INFORMATIVA Nº 02/2026 PRORROGAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 04 ACRÉSCIMO DE VAGAS",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 VERSÃO RETIFICADA"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+   "uf": "AM e RO",
+   "titulo": "Marinha do Brasil - AM e RO prorroga inscrições de seleção para Oficiais Temporários",
+   "vagas": "23 vagas",
+   "salario_max": null,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-11",
+   "cargos_ti": [
+    "Informática (Manaus-AM) (3 vagas)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 150,00",
+   "prova": "",
+   "banca": "Com9ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2) - RETIFICADO EM 25/11/2026"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
+   "orgao": "Com2ºDN - Comando do 2º Distrito Naval",
+   "uf": "BA",
+   "titulo": "Marinha do Brasil - Com2ºDN abre seleção com 65 vagas para praças temporários na BA e SE",
+   "vagas": "65 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de dados (1 vaga)"
+   ],
+   "perfis": [
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "14 de março de 2027",
+   "banca": "Com2ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 4/2026",
+    "CRONOGRAMA DE EVENTOS"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios",
+   "orgao": "Com7ºDN - Comando do 7º Distrito Naval",
+   "uf": "DF",
+   "titulo": "Marinha do Brasil - DF e TO: Processo Seletivo abre 37 vagas para Praças temporários",
+   "vagas": "37 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de Dados (1 vaga)"
+   ],
+   "perfis": [
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "",
+   "banca": "Com7ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026",
+    "COMUNICADO AOS VOLUNTÁRIOS - 02"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem",
+   "orgao": "Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil",
+   "uf": "PA",
+   "titulo": "Marinha do Brasil - PA: Processo Seletivo abre 27 vagas para praças temporárias em Belém",
+   "vagas": "27 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de Dados (2 vagas)"
+   ],
+   "perfis": [
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "14 de março de 2027",
+   "banca": "Com4ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 04/2026"
+   ],
+   "visto_em": "2026-12-26"
+  },
+  "marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario": {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario",
+   "orgao": "Com5ºDN - Comando do 5º Distrito Naval",
+   "uf": "RS",
+   "titulo": "Marinha do Brasil - RS e SC abre 27 vagas para serviço militar voluntário temporário",
+   "vagas": "27 vagas",
+   "salario_max": null,
+   "nivel": "Fundamental / Médio / Técnico",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-03",
+   "cargos_ti": [
+    "Processamento de Dados, Infraestrutura, em Rio Grande/RS (1 vaga)"
+   ],
+   "perfis": [
+    "infra",
+    "dados"
+   ],
+   "taxa": "R$ 75,00",
+   "prova": "14 de março de 2027",
+   "banca": "Com5ºDN",
+   "site_inscricao": "",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2027"
+   ],
+   "visto_em": "2026-12-26"
+  },
   "municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil": {
    "url": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
    "orgao": "Prefeitura de Jacinto Machado",
@@ -1513,31 +1876,6 @@
    ],
    "visto_em": "2026-12-22"
   },
-  "prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
-   "orgao": "Prefeitura de Campos do Jordão",
-   "uf": "SP",
-   "titulo": "Prefeitura de Campos do Jordão - SP abre seleção na Educação com salários de até R$ 8.172,78",
-   "vagas": "",
-   "salario_max": 8172.78,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-25",
-   "cargos_ti": [
-    "Monitor de Oficina de Informática"
-   ],
-   "perfis": [
-    "geral"
-   ],
-   "taxa": "R$ 40,00 a R$ 50,00",
-   "prova": "3 de janeiro de 2027",
-   "banca": "",
-   "site_inscricao": "www.promun.com.br",
-   "editais": [
-    "EDITAL DE ABERTURA DO PROCESSO SELETIVO Nº 07/2026"
-   ],
-   "visto_em": "2026-11-26"
-  },
   "prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493",
    "orgao": "Prefeitura de Canapi",
@@ -1587,31 +1925,6 @@
     "EDITAL Nº 1/2026"
    ],
    "visto_em": "2026-12-22"
-  },
-  "prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva",
-   "orgao": "Prefeitura de Capitão Gervásio Oliveira",
-   "uf": "PI",
-   "titulo": "Prefeitura de Capitão Gervásio Oliveira - PI abre seleção com 44 vagas e reserva",
-   "vagas": "44 vagas",
-   "salario_max": 2565.32,
-   "nivel": "Fundamental / Médio / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-25",
-   "cargos_ti": [
-    "Professor de Computação (1 vaga)"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 70,00 a R$ 100,00",
-   "prova": "",
-   "banca": "",
-   "site_inscricao": "institutoibed.org",
-   "editais": [
-    "EDITAL Nº 1/2026"
-   ],
-   "visto_em": "2026-12-17"
   },
   "prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil",
@@ -1841,6 +2154,33 @@
     "EDITAL DE ABERTURA Nº 001/2026"
    ],
    "visto_em": "2026-12-10"
+  },
+  "prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo",
+   "orgao": "Prefeitura de Francisco Ayres",
+   "uf": "PI",
+   "titulo": "Prefeitura de Francisco Ayres - PI anuncia continuidade de processo seletivo",
+   "vagas": "15 vagas",
+   "salario_max": 2579.92,
+   "nivel": "Superior",
+   "inscricao_inicio": "2026-12-28",
+   "inscricao_fim": "2027-01-09",
+   "cargos_ti": [
+    "Professor de Informática (1 vaga + CR)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 100,00",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 1/2026",
+    "SUSPENSÃO - EDITAL Nº 1/2026",
+    "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO"
+   ],
+   "visto_em": "2026-12-26"
   },
   "prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao",
@@ -4054,7 +4394,6 @@
   }
  },
  "ignorados": {
-  "https://www.pciconcursos.com.br/noticias/fatec-teodoro-sampaio-sp-abre-7-processos-seletivos-para-professores-de-ensino-superior": "2026-12-25",
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva": "2027-01-15",
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-educacao-especial-em-remanso": "2027-01-04",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-acorizal-mt-abre-selecoes-para-a-area-da-educacao-com-salarios-de-ate-2993": "2027-01-08",
@@ -4080,10 +4419,12 @@
   "camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas": "2027-01-06",
   "camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561": "2027-01-11",
   "camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664": "2027-02-04",
+  "cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores": "2027-01-13",
   "cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388": "2027-02-18",
   "cetesb-sp-abre-concursos-publicos-para-diversos-cargos": "2027-01-11",
   "cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior": "2027-01-11",
   "comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear": "2027-01-05",
+  "comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios": "2027-01-11",
   "confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior": "2027-01-11",
   "coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692": "2027-01-11",
   "crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife": "2027-01-19",
@@ -4116,6 +4457,13 @@
   "ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340": "2027-01-05",
   "ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura": "2027-01-11",
   "instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude": "2027-01-04",
+  "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": "2027-01-11",
+  "marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas": "2027-01-11",
+  "marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios": "2027-01-11",
+  "marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr": "2027-01-11",
+  "marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios": "2027-01-11",
+  "marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se": "2027-02-03",
+  "marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem": "2027-02-03",
   "municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil": "2026-12-27",
   "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487": "2027-01-14",
   "municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva": "2026-12-26",
@@ -4132,10 +4480,8 @@
   "prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade": "2027-01-08",
   "prefeitura-de-borborema-sp-abre-concurso-com-29-vagas": "2027-01-18",
   "prefeitura-de-campo-do-meio-mg-abre-concurso-publico-com-226-vagas": "2027-03-23",
-  "prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172": "2026-12-25",
   "prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493": "2027-01-11",
   "prefeitura-de-caparao-mg-abre-concurso-publico-com-87-vagas-e-salarios-de-ate-5692": "2027-03-23",
-  "prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva": "2026-12-25",
   "prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil": "2027-03-02",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-38-vagas-e-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491": "2027-01-18",
@@ -4146,6 +4492,7 @@
   "prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069": "2026-12-28",
   "prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva": "2026-12-30",
   "prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior": "2027-01-08",
+  "prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo": "2027-01-09",
   "prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": "2027-01-20",
   "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": "2027-01-20",
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": "2027-01-07",
