@@ -1225,6 +1225,36 @@
    ],
    "visto_em": "2026-12-24"
   },
+  "jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis": {
+   "url": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis",
+   "orgao": "Prefeitura de Jacinto Machado",
+   "uf": "SC",
+   "titulo": "Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis",
+   "vagas": "39 vagas",
+   "salario_max": 16707.51,
+   "nivel": "Fundamental Incompleto / Fundamental / Médio Incompleto / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-27",
+   "cargos_ti": [
+    "Professor de Informática (1 vaga e cadastro reserva)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 80,00 a R$ 100,00",
+   "prova": "9 de janeiro de 2027",
+   "banca": "Legalle Concursos",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 01/2026",
+    "EDITAL DE PROCESSO SELETIVO Nº 02/2026",
+    "EDITAL DE PROCESSO SELETIVO Nº 03/2026",
+    "EDITAL DE PROCESSO SELETIVO Nº 04/2026",
+    "COMUNICADO OFICIAL - PROCESSOS SELETIVOS Nº 02, 03 E 04/2026 - SUSPENSÃO",
+    "EDITAL Nº 01/2026 - RETIFICAÇÃO"
+   ],
+   "visto_em": "2026-12-27"
+  },
   "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": {
    "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
    "orgao": "Comando do 2º Distrito Naval da Marinha do Brasil",
@@ -1475,38 +1505,6 @@
     "AVISO DE CONVOCAÇÃO Nº 03/2027"
    ],
    "visto_em": "2026-12-26"
-  },
-  "municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil": {
-   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
-   "orgao": "Prefeitura de Jacinto Machado",
-   "uf": "SC",
-   "titulo": "Município de Jacinto Machado - SC abre 4 processos seletivos com 94 vagas e salários de até R$ 16 mil",
-   "vagas": "94 vagas",
-   "salario_max": 16707.51,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-27",
-   "cargos_ti": [
-    "Professor de Informática (1 vaga e cadastro reserva)",
-    "Agente de TI (1 vaga e cadastro reserva)",
-    "Técnico em Informática (1 vaga e cadastro reserva)"
-   ],
-   "perfis": [
-    "docencia",
-    "geral",
-    "suporte"
-   ],
-   "taxa": "R$ 80,00 a R$ 100,00",
-   "prova": "9 de janeiro de 2027",
-   "banca": "Legalle Concursos",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 01/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 02/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 03/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 04/2026"
-   ],
-   "visto_em": "2026-12-15"
   },
   "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487": {
    "url": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
@@ -4404,6 +4402,8 @@
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941": "2027-01-05",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-23-vagas-e-cadastro-reserva": "2027-01-03",
   "https://www.pciconcursos.com.br/noticias/seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura": "2027-02-05",
+  "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-para-professor-adjunto-na-faculdade-de-engenharia": "2027-02-22",
+  "https://www.pciconcursos.com.br/noticias/uerj-rj-oferece-vaga-para-professor-adjunto-com-salario-de-7341-na-area-de-engenharia": "2027-02-22",
   "https://www.pciconcursos.com.br/noticias/ufam-retifica-selecao-para-77-vagas-de-professor-substituto": "2027-01-22",
   "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-engenharia-eletrica": "2027-02-15",
   "https://www.pciconcursos.com.br/noticias/uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-de-6157": "2027-01-27",
@@ -4461,6 +4461,7 @@
   "ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340": "2027-01-05",
   "ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura": "2027-01-11",
   "instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude": "2027-01-04",
+  "jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis": "2026-12-27",
   "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": "2027-01-11",
   "marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas": "2027-01-11",
   "marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios": "2027-01-11",
