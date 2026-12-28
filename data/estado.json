@@ -1,14 +1,43 @@
 {
  "concursos": {
-  "anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": {
-   "url": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+  "ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": {
+   "url": "https://www.pciconcursos.com.br/noticias/ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior",
+   "orgao": "ADE Sampa - Agência São Paulo de Desenvolvimento",
+   "uf": "SP",
+   "titulo": "ADE Sampa - SP mantém seleção para cadastro reserva de estagiários em 26 áreas de nível superior",
+   "vagas": "",
+   "salario_max": 1500.0,
+   "nivel": "Superior Incompleto",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-31",
+   "cargos_ti": [
+    "Estagiário de Análise e Desenvolvimento de Sistemas",
+    "Estagiário de Ciências da Computação",
+    "Estagiário de Sistemas de Informação"
+   ],
+   "perfis": [
+    "dev",
+    "geral"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Centro de Integração Empresa-Escola (CIEE)",
+   "site_inscricao": "",
+   "editais": [
+    "COMUNICADO DE SELEÇÃO PARA HABILITAÇÃO",
+    "ANEXO I - EXTRATO QUADRO DE VAGAS"
+   ],
+   "visto_em": "2026-12-28"
+  },
+  "anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": {
+   "url": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
    "orgao": "ANPD - Agência Nacional de Proteção de Dados",
-   "uf": "DF",
-   "titulo": "ANPD - DF abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
+   "uf": "Nacional",
+   "titulo": "ANPD abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
    "vagas": "50 vagas",
    "salario_max": 17726.42,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-25",
    "cargos_ti": [
     "Especialista em Regulação de Proteção de Dados, formação em Tecnologia da Informação (5 vagas)"
@@ -23,7 +52,57 @@
    "editais": [
     "EDITAL Nº 1"
    ],
-   "visto_em": "2026-12-22"
+   "visto_em": "2026-12-28"
+  },
+  "banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp": {
+   "url": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+   "orgao": "BCB - Banco Central do Brasil",
+   "uf": "Nacional",
+   "titulo": "Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP",
+   "vagas": "100 vagas",
+   "salario_max": 20000.0,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-04",
+   "cargos_ti": [
+    "Auditor, perfil Segurança Cibernética (15 vagas)"
+   ],
+   "perfis": [
+    "seguranca"
+   ],
+   "taxa": "R$ 100,00",
+   "prova": "11 de abril de 2027",
+   "banca": "FGV",
+   "site_inscricao": "conhecimento.fgv.br/concursos",
+   "editais": [
+    "EDITAL Nº 1/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
+  "banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico": {
+   "url": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
+   "orgao": "BCB - Banco Central do Brasil",
+   "uf": "Nacional",
+   "titulo": "Banco Central do Brasil abre concurso com 50 vagas para Técnico",
+   "vagas": "50 vagas",
+   "salario_max": 8300.0,
+   "nivel": "Ensino Médio",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-04",
+   "cargos_ti": [
+    "Técnico do Banco Central do Brasil, área de Suporte Técnico Administrativo (50 vagas)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "R$ 70,00",
+   "prova": "11 de abril de 2027",
+   "banca": "FGV",
+   "site_inscricao": "conhecimento.fgv.br/concursos",
+   "editais": [
+    "EDITAL Nº 2/2026"
+   ],
+   "visto_em": "2026-12-28"
   },
   "camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas": {
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
@@ -58,7 +137,7 @@
    "vagas": "26 vagas",
    "salario_max": 11629.67,
    "nivel": "Médio / Superior",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-20",
    "cargos_ti": [
     "Analista Legislativo - Tecnologia da Informação (5 vagas)"
@@ -110,7 +189,7 @@
    "vagas": "16 vagas",
    "salario_max": 3900.0,
    "nivel": "Fundamental / Médio / Técnico",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-08",
    "cargos_ti": [
     "Técnico em Informática (1 vaga)"
@@ -710,6 +789,31 @@
    ],
    "visto_em": "2026-12-09"
   },
+  "funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste": {
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste",
+   "orgao": "Funcamp - AME Santa Bárbara d'Oeste",
+   "uf": "SP",
+   "titulo": "Funcamp - SP abre processo seletivo para técnico em informática em Santa Bárbara d'Oeste",
+   "vagas": "1 vaga",
+   "salario_max": 3331.45,
+   "nivel": "Técnico / Superior Incompleto / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-05",
+   "cargos_ti": [
+    "Técnico em Informática (1 vaga)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Funcamp",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 140/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": {
    "url": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas",
    "orgao": "Fundhas - Fundação Hélio Augusto de Souza",
@@ -760,6 +864,32 @@
    ],
    "visto_em": "2026-12-19"
   },
+  "if-goiano-go-abre-processo-seletivo-para-professores-de-historia-e-informatica-em-ceres": {
+   "url": "https://www.pciconcursos.com.br/noticias/if-goiano-go-abre-processo-seletivo-para-professores-de-historia-e-informatica-em-ceres",
+   "orgao": "IF Goiano - Instituto Federal de Educação, Ciência e Tecnologia Goiano",
+   "uf": "GO",
+   "titulo": "IF Goiano - GO abre processo seletivo para professores de História e Informática em Ceres",
+   "vagas": "2 vagas",
+   "salario_max": 8058.29,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-18",
+   "cargos_ti": [
+    "Professor substituto de Informática (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 50,00",
+   "prova": "16 de fevereiro de 2027",
+   "banca": "Sistema de Seleção do IF Goiano",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 31",
+    "ANEXO I"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas": {
    "url": "https://www.pciconcursos.com.br/noticias/if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas",
    "orgao": "IF Sudeste MG - Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais",
@@ -789,31 +919,33 @@
    ],
    "visto_em": "2026-12-10"
   },
-  "ifes-es-abre-processos-seletivos-para-professores-substitutos-no-campus-alegre": {
-   "url": "https://www.pciconcursos.com.br/noticias/ifes-es-abre-processos-seletivos-para-professores-substitutos-no-campus-alegre",
+  "ifes-es-abre-selecao-para-cadastro-reserva-de-professores-regentes-em-diversas-areas-de-computacao": {
+   "url": "https://www.pciconcursos.com.br/noticias/ifes-es-abre-selecao-para-cadastro-reserva-de-professores-regentes-em-diversas-areas-de-computacao",
    "orgao": "Ifes - Instituto Federal do Espírito Santo",
    "uf": "ES",
-   "titulo": "Ifes - ES abre processos seletivos para professores substitutos no campus Alegre",
-   "vagas": "3 vagas",
-   "salario_max": 8340.33,
+   "titulo": "Ifes - ES abre seleção para cadastro reserva de professores regentes em diversas áreas de computação",
+   "vagas": "",
+   "salario_max": 1850.0,
    "nivel": "Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-27",
+   "inscricao_fim": "2027-01-03",
    "cargos_ti": [
-    "Professor substituto de Ciência da Computação (2 vagas)"
+    "Professor Regente de Produção de Texto e Pesquisa em Computação",
+    "Professor Regente de Engenharia de Software",
+    "Professor Regente de Banco de Dados LI"
    ],
    "perfis": [
     "docencia"
    ],
    "taxa": "",
-   "prova": "",
-   "banca": "Ciência da Computação (Edital nº 02/2026)",
+   "prova": "27 e 28 de janeiro de 2027",
+   "banca": "Centro de Referência em Formação e em Educação a Distância (Cefor)",
    "site_inscricao": "",
    "editais": [
-    "EDITAL Nº 2",
-    "EDITAL Nº 3"
+    "EDITAL Nº 114/2026",
+    "ANEXO I - CRONOGRAMA"
    ],
-   "visto_em": "2026-12-22"
+   "visto_em": "2026-12-28"
   },
   "iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior": {
    "url": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
@@ -920,6 +1052,34 @@
    ],
    "visto_em": "2026-12-20"
   },
+  "ifg-go-abre-selecao-para-professores-substitutos-em-inhumas": {
+   "url": "https://www.pciconcursos.com.br/noticias/ifg-go-abre-selecao-para-professores-substitutos-em-inhumas",
+   "orgao": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
+   "uf": "GO",
+   "titulo": "IFG - GO abre seleção para professores substitutos em Inhumas",
+   "vagas": "2 vagas",
+   "salario_max": 5037.78,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-27",
+   "cargos_ti": [
+    "Professor Substituto de Informática (1 vaga reservada a candidatos negros - pretos e pardos)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 40,00",
+   "prova": "11 de fevereiro de 2027",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 11/2026",
+    "ANEXOS I A VIII DO EDITAL Nº 11/2026",
+    "EDITAL Nº 12/2026 - PRORROGAÇÃO DAS INSCRIÇÕES",
+    "COMUNICADO SOBRE PAGAMENTO DA TAXA DE INSCRIÇÕES"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica": {
    "url": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
    "orgao": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
@@ -971,34 +1131,6 @@
     "ANEXOS DO EDITAL Nº 265/2026 (I A XII)"
    ],
    "visto_em": "2026-12-24"
-  },
-  "ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude": {
-   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude",
-   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-   "uf": "PE",
-   "titulo": "IFPE - PE abre processo seletivo para professores no Projeto Pronasci Juventude",
-   "vagas": "Cadastro de reserva, bolsa de R$ 50,00 por hora",
-   "salario_max": 50.0,
-   "nivel": "Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-27",
-   "cargos_ti": [
-    "Professor de Fundamentos de Redes de Computadores",
-    "Professor de Projeto Físico e Lógico de Redes de Computadores",
-    "Professor de Informática Básica",
-    "Professor de Informática Aplicada à Administração e Ferramentas Digitais"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "",
-   "prova": "",
-   "banca": "",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL Nº 55"
-   ],
-   "visto_em": "2026-12-22"
   },
   "ifpr-pr-abre-processos-seletivos-para-professor-substituto-em-capanema": {
    "url": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processos-seletivos-para-professor-substituto-em-capanema",
@@ -1224,36 +1356,6 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
    ],
    "visto_em": "2026-12-24"
-  },
-  "jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis": {
-   "url": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis",
-   "orgao": "Prefeitura de Jacinto Machado",
-   "uf": "SC",
-   "titulo": "Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis",
-   "vagas": "39 vagas",
-   "salario_max": 16707.51,
-   "nivel": "Fundamental Incompleto / Fundamental / Médio Incompleto / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-27",
-   "cargos_ti": [
-    "Professor de Informática (1 vaga e cadastro reserva)"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 80,00 a R$ 100,00",
-   "prova": "9 de janeiro de 2027",
-   "banca": "Legalle Concursos",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 01/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 02/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 03/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 04/2026",
-    "COMUNICADO OFICIAL - PROCESSOS SELETIVOS Nº 02, 03 E 04/2026 - SUSPENSÃO",
-    "EDITAL Nº 01/2026 - RETIFICAÇÃO"
-   ],
-   "visto_em": "2026-12-27"
   },
   "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": {
    "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
@@ -1745,31 +1847,6 @@
    ],
    "visto_em": "2026-12-25"
   },
-  "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330",
-   "orgao": "Prefeitura de Bocaina do Sul",
-   "uf": "SC",
-   "titulo": "Prefeitura de Bocaina do Sul - SC abre processo seletivo com salários de até R$ 16.330,13",
-   "vagas": "",
-   "salario_max": 16330.13,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-27",
-   "cargos_ti": [
-    "Professor de Informática"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 60,00 a R$ 100,00",
-   "prova": "10 de janeiro de 2027",
-   "banca": "Legalle Concursos",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
-   ],
-   "visto_em": "2026-12-09"
-  },
   "prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade",
    "orgao": "Prefeitura de Bom Jesus do Oeste",
@@ -1922,6 +1999,31 @@
     "EDITAL Nº 03/2026"
    ],
    "visto_em": "2026-12-02"
+  },
+  "prefeitura-de-constantina-rs-abre-processo-seletivo-com-55-vagas-e-cadastro-reserva-para-professores": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-constantina-rs-abre-processo-seletivo-com-55-vagas-e-cadastro-reserva-para-professores",
+   "orgao": "Prefeitura de Constantina",
+   "uf": "RS",
+   "titulo": "Prefeitura de Constantina - RS abre processo seletivo com 55 vagas e cadastro reserva para professores",
+   "vagas": "55 vagas + 44 vagas de CR",
+   "salario_max": 2821.85,
+   "nivel": "Médio / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-08",
+   "cargos_ti": [
+    "Professor de Computação (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
+   ],
+   "visto_em": "2026-12-28"
   },
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491",
@@ -2134,7 +2236,7 @@
    "vagas": "15 vagas",
    "salario_max": 2579.92,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-09",
    "cargos_ti": [
     "Professor de Informática (1 vaga + CR)"
@@ -2152,6 +2254,33 @@
     "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO"
    ],
    "visto_em": "2026-12-26"
+  },
+  "prefeitura-de-gramado-rs-abre-processo-seletivo-com-33-vagas-de-estagio-e-cadastro-reserva": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-processo-seletivo-com-33-vagas-de-estagio-e-cadastro-reserva",
+   "orgao": "Prefeitura de Gramado",
+   "uf": "RS",
+   "titulo": "Prefeitura de Gramado - RS abre processo seletivo com 33 vagas de estágio e cadastro reserva",
+   "vagas": "33 vagas",
+   "salario_max": 1445.9,
+   "nivel": "Médio Incompleto / Magistério / Técnico Incompleto / Superior Incompleto",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-20",
+   "cargos_ti": [
+    "Técnico em Informática (cadastro reserva)",
+    "Tecnologia da Informação, Ciência da Computação, Sistemas de Informação (1 vaga e cadastro reserva)"
+   ],
+   "perfis": [
+    "suporte",
+    "dev"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "www.cieers.org.br",
+   "editais": [
+    "EDITAL Nº 07/2026"
+   ],
+   "visto_em": "2026-12-28"
   },
   "prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao",
@@ -2420,6 +2549,33 @@
    ],
    "visto_em": "2026-11-28"
   },
+  "prefeitura-de-jaguari-rs-abre-selecao-para-o-programa-bolsa-estagio-em-diversas-areas": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaguari-rs-abre-selecao-para-o-programa-bolsa-estagio-em-diversas-areas",
+   "orgao": "Prefeitura de Jaguari",
+   "uf": "RS",
+   "titulo": "Prefeitura de Jaguari - RS abre seleção para o Programa Bolsa Estágio em diversas áreas",
+   "vagas": "",
+   "salario_max": 850.0,
+   "nivel": "Médio Incompleto / Magistério / Técnico Incompleto / Superior Incompleto",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-18",
+   "cargos_ti": [
+    "Superior em Análise e Desenvolvimento de Sistemas ou Ciências da Computação",
+    "Técnico em Informática"
+   ],
+   "perfis": [
+    "dev",
+    "suporte"
+   ],
+   "taxa": "",
+   "prova": "22 de janeiro de 2027",
+   "banca": "Conjuntos",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
    "orgao": "Prefeitura de Jandira",
@@ -2526,6 +2682,31 @@
    ],
    "visto_em": "2026-11-09"
   },
+  "prefeitura-de-luiz-alves-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luiz-alves-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva",
+   "orgao": "Prefeitura de Luiz Alves",
+   "uf": "SC",
+   "titulo": "Prefeitura de Luiz Alves - SC abre processo seletivo para diversos cargos e cadastro reserva",
+   "vagas": "",
+   "salario_max": 6542.64,
+   "nivel": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-13",
+   "cargos_ti": [
+    "Técnico em Manutenção e Suporte em Informática"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "R$ 21,77 a R$ 38,70",
+   "prova": "24 de janeiro de 2027",
+   "banca": "SC Treinamentos",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 09/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao",
    "orgao": "Prefeitura de Manicoré",
@@ -2583,6 +2764,31 @@
     "RETIFICAÇÃO DE CRONOGRAMA"
    ],
    "visto_em": "2026-12-10"
+  },
+  "prefeitura-de-nova-marilandia-mt-abre-selecao-com-salarios-de-ate-7074": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-marilandia-mt-abre-selecao-com-salarios-de-ate-7074",
+   "orgao": "Prefeitura de Nova Marilândia",
+   "uf": "MT",
+   "titulo": "Prefeitura de Nova Marilândia - MT abre seleção com salários de até R$ 7.074,42",
+   "vagas": "6 vagas",
+   "salario_max": 7074.42,
+   "nivel": "Alfabetizado / Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-17",
+   "cargos_ti": [
+    "Operador de Computação e Sistema de Informação (1 vaga)"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 50,00 a R$ 100,00",
+   "prova": "31 de janeiro de 2027",
+   "banca": "Instituto Select",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "visto_em": "2026-12-28"
   },
   "prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
@@ -3052,6 +3258,31 @@
    ],
    "visto_em": "2026-12-18"
   },
+  "prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "orgao": "Prefeitura de São Nicolau",
+   "uf": "RS",
+   "titulo": "Prefeitura de São Nicolau - RS abre concurso com salários de até R$ 14.770,60",
+   "vagas": "63 vagas",
+   "salario_max": 14770.6,
+   "nivel": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-04",
+   "cargos_ti": [
+    "Técnico em Informática (1 vaga)"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "R$ 80,00 a R$ 170,00",
+   "prova": "7 de março de 2027",
+   "banca": "Instituto Objetiva",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "prefeitura-de-sao-vicente-do-sul-rs-abre-selecao-para-profissionais-da-educacao-com-28-vagas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-vicente-do-sul-rs-abre-selecao-para-profissionais-da-educacao-com-28-vagas-e-cadastro-reserva",
    "orgao": "Prefeitura de São Vicente do Sul",
@@ -3213,14 +3444,14 @@
    ],
    "visto_em": "2026-12-03"
   },
-  "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva",
+  "prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva",
    "orgao": "Prefeitura de Tapes",
    "uf": "RS",
-   "titulo": "Prefeitura de Tapes - RS abre concurso para diversos cargos e cadastro reserva",
+   "titulo": "Prefeitura de Tapes - RS retifica concurso para diversos cargos e cadastro reserva",
    "vagas": "17 vagas",
    "salario_max": 7200.16,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "nivel": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior",
    "inscricao_inicio": "",
    "inscricao_fim": "2026-12-31",
    "cargos_ti": [
@@ -3234,9 +3465,11 @@
    "banca": "",
    "site_inscricao": "www.legalleconcursos.com.br",
    "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
+    "EDITAL DE ABERTURA E INSCRIÇÕES (CONSOLIDADO)",
+    "EDITAL DE RETIFICAÇÃO DE 15/12/2026"
    ],
-   "visto_em": "2026-12-03"
+   "visto_em": "2026-12-28"
   },
   "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios",
@@ -3246,7 +3479,7 @@
    "vagas": "",
    "salario_max": 1500.0,
    "nivel": "Médio Incompleto / Técnico Incompleto / Superior Incompleto",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-24",
    "cargos_ti": [
     "Estagiário de Análise e Desenvolvimento de Sistemas",
@@ -3794,7 +4027,7 @@
    "vagas": "1 vaga",
    "salario_max": null,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-11",
    "cargos_ti": [
     "Professor substituto de Ciência da Computação (1 vaga)"
@@ -4049,7 +4282,7 @@
    "vagas": "19 vagas",
    "salario_max": 13753.96,
    "nivel": "Superior",
-   "inscricao_inicio": "2026-12-28",
+   "inscricao_inicio": "",
    "inscricao_fim": "2027-01-25",
    "cargos_ti": [
     "Professor do Magistério Superior na área de Ciência da Computação: Engenharia de Software (1 vaga)",
@@ -4124,6 +4357,31 @@
     "EDITAL DE SELEÇÃO Nº 73/2026"
    ],
    "visto_em": "2026-12-18"
+  },
+  "ufvjm-mg-abre-processo-seletivo-para-professores-substitutos-em-diversos-campi": {
+   "url": "https://www.pciconcursos.com.br/noticias/ufvjm-mg-abre-processo-seletivo-para-professores-substitutos-em-diversos-campi",
+   "orgao": "UFVJM - Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+   "uf": "MG",
+   "titulo": "UFVJM - MG abre processo seletivo para professores substitutos em diversos campi",
+   "vagas": "24 vagas",
+   "salario_max": 8340.33,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-10",
+   "cargos_ti": [
+    "Professor substituto de Ciência da Computação ou Engenharias, com atuação em Inteligência Artificial e áreas relacionadas (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 75,00 a R$ 200,00",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 107"
+   ],
+   "visto_em": "2026-12-28"
   },
   "unb-df-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340": {
    "url": "https://www.pciconcursos.com.br/noticias/unb-df-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340",
@@ -4414,6 +4672,32 @@
    ],
    "visto_em": "2026-11-27"
   },
+  "usp-sp-abre-concurso-publico-para-professor-titular-em-ciencia-da-computacao": {
+   "url": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-em-ciencia-da-computacao",
+   "orgao": "USP - Universidade de São Paulo",
+   "uf": "SP",
+   "titulo": "USP - SP abre concurso público para professor titular em ciência da computação",
+   "vagas": "1 vaga",
+   "salario_max": 24309.11,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-15",
+   "cargos_ti": [
+    "Professor Titular em Ciência da Computação (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Universidade de São Paulo (USP)",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 039/2026",
+    "RETIFICAÇÃO DO EDITAL Nº 039/2026"
+   ],
+   "visto_em": "2026-12-28"
+  },
   "usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each": {
    "url": "https://www.pciconcursos.com.br/noticias/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each",
    "orgao": "EACH - Escola de Artes, Ciências e Humanidades da Universidade de São Paulo",
@@ -4451,7 +4735,6 @@
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva": "2027-01-15",
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-educacao-especial-em-remanso": "2027-01-04",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-acorizal-mt-abre-selecoes-para-a-area-da-educacao-com-salarios-de-ate-2993": "2027-01-08",
-  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009": "2026-12-27",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-lucas-do-rio-verde-mt-abre-concurso-para-diversas-areas": "2027-01-20",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941": "2027-01-05",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-23-vagas-e-cadastro-reserva": "2027-01-03",
@@ -4466,6 +4749,7 @@
   "https://www.pciconcursos.com.br/noticias/usp-sp-abre-tres-concursos-para-professor-doutor-na-fzea-com-remuneracao-de-16994": "2027-02-15"
  },
  "enviados": {
+  "ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": "2026-12-31",
   "anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": "2027-01-25",
   "camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas": "2027-01-21",
   "camara-de-cuiaba-mt-reabre-inscricoes-de-concurso-publico-com-26-vagas": "2027-01-20",
@@ -4493,19 +4777,20 @@
   "dpe-am-abre-concurso-publico-com-salarios-de-ate-8006": "2027-01-04",
   "dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197": "2027-01-04",
   "fiec-de-indaiatuba-sp-abre-selecao-para-professores-de-ensino-tecnico-em-diversas-areas": "2027-01-06",
+  "funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste": "2027-01-05",
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": "2026-12-28",
   "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-para-niveis-medio-tecnico-e-superior": "2026-12-28",
   "fundhas-sp-abre-concurso-publico-com-20-vagas-e-cadastro-reserva-em-diversas-areas-de-atuacao": "2026-12-28",
   "if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa": "2027-01-10",
+  "if-goiano-go-abre-processo-seletivo-para-professores-de-historia-e-informatica-em-ceres": "2027-01-18",
   "if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas": "2027-02-04",
-  "ifes-es-abre-processos-seletivos-para-professores-substitutos-no-campus-alegre": "2026-12-27",
+  "ifes-es-abre-selecao-para-cadastro-reserva-de-professores-regentes-em-diversas-areas-de-computacao": "2027-01-03",
   "iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior": "2027-01-18",
   "iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas": "2027-01-18",
   "ifg-go-abre-concurso-publico-com-63-vagas-para-professores-ebtt": "2027-01-14",
   "ifg-go-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-formosa": "2027-02-01",
   "ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica": "2027-01-22",
   "ifmt-mt-abre-processo-seletivo-com-23-vagas-para-professores-substitutos": "2027-01-18",
-  "ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude": "2026-12-27",
   "ifpr-pr-abre-processos-seletivos-para-professor-substituto-em-capanema": "2027-01-11",
   "ifrj-retifica-processo-seletivo-com-96-vagas-para-professor-substituto": "2027-01-15",
   "ifrj-rj-abre-processo-seletivo-com-98-vagas-para-professor-substituto": "2027-01-15",
@@ -4515,7 +4800,6 @@
   "ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340": "2027-01-05",
   "ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura": "2027-01-11",
   "instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude": "2027-01-04",
-  "jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis": "2026-12-27",
   "marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia": "2027-01-11",
   "marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas": "2027-01-11",
   "marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios": "2027-01-11",
@@ -4525,7 +4809,6 @@
   "marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios": "2027-02-03",
   "marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem": "2027-02-03",
   "marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario": "2027-02-03",
-  "municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil": "2026-12-27",
   "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487": "2027-01-14",
   "policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505": "2027-01-14",
   "policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior": "2027-02-01",
@@ -4535,14 +4818,13 @@
   "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": "2027-01-07",
   "prefeitura-de-boa-vista-do-sul-rs-abre-processo-seletivo-para-professores": "2027-01-05",
   "prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao": "2026-12-31",
-  "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330": "2026-12-27",
-  "prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-para-diversos-cargos-nas-areas-de-educacao-saude-e-operacional": "2026-12-27",
   "prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade": "2027-01-08",
   "prefeitura-de-borborema-sp-abre-concurso-com-29-vagas": "2027-01-18",
   "prefeitura-de-campo-do-meio-mg-abre-concurso-publico-com-226-vagas": "2027-03-23",
   "prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493": "2027-01-11",
   "prefeitura-de-caparao-mg-abre-concurso-publico-com-87-vagas-e-salarios-de-ate-5692": "2027-03-23",
   "prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil": "2027-03-02",
+  "prefeitura-de-constantina-rs-abre-processo-seletivo-com-55-vagas-e-cadastro-reserva-para-professores": "2027-01-08",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-38-vagas-e-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640": "2027-01-07",
@@ -4564,13 +4846,16 @@
   "prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423": "2027-01-07",
   "prefeitura-de-itiquira-mt-abre-processo-seletivo-para-diversos-cargos-com-salarios-de-ate-6-mil": "2027-01-12",
   "prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847": "2027-02-15",
+  "prefeitura-de-jaguari-rs-abre-selecao-para-o-programa-bolsa-estagio-em-diversas-areas": "2027-01-18",
   "prefeitura-de-jandira-sp-abre-concurso-publico-com-salarios-de-ate-6812": "2027-01-04",
   "prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil": "2027-01-04",
   "prefeitura-de-jaquirana-rs-abre-concurso-com-66-vagas-e-salarios-de-ate-11023": "2027-01-10",
   "prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867": "2027-01-07",
   "prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas": "2027-01-06",
+  "prefeitura-de-luiz-alves-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva": "2027-01-13",
   "prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao": "2027-01-04",
   "prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas": "2026-12-28",
+  "prefeitura-de-nova-marilandia-mt-abre-selecao-com-salarios-de-ate-7074": "2027-01-17",
   "prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979": "2027-01-04",
   "prefeitura-de-ouro-verde-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-area-da-educacao": "2026-12-30",
   "prefeitura-de-paraiso-sp-abre-concurso-com-57-vagas-e-salarios-de-ate-13-9-mil": "2026-12-29",
@@ -4598,6 +4883,7 @@
   "prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842": "2027-02-12",
   "prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": "2027-01-04",
   "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
+  "prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
   "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": "2027-01-24",
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
   "prefeitura-de-videira-sc-abre-selecao-para-cadastro-reserva-em-diversos-cargos": "2027-01-11",
@@ -4635,6 +4921,7 @@
   "ufr-mt-abre-concurso-publico-com-19-vagas-para-professor-do-magisterio-superior": "2027-01-25",
   "ufv-mg-abre-concursos-para-professores-com-salarios-de-ate-13753": "2027-01-22",
   "ufv-mg-abre-vaga-para-professor-substituto-em-estatistica-e-ciencia-de-dados": "2027-01-01",
+  "ufvjm-mg-abre-processo-seletivo-para-professores-substitutos-em-diversos-campi": "2027-01-10",
   "unb-df-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340": "2026-12-30",
   "unc-sc-abre-processo-seletivo-para-7-vagas-de-professores-em-diversas-areas-em-mafra": "2027-02-02",
   "unesp-sp-abre-4-concursos-para-professores-no-departamento-de-computacao-em-bauru": "2027-01-05",
@@ -4649,6 +4936,7 @@
   "usp-sp-abre-6-concursos-publicos-para-o-cargo-de-professor-titular-em-diversas-areas": "2027-07-05",
   "usp-sp-abre-concurso-publico-para-o-cargo-de-professor-titular-na-area-de-sistemas-de-computacao": "2027-01-08",
   "usp-sp-abre-concurso-publico-para-professor-doutor-em-sistemas-de-informacao": "2027-01-11",
+  "usp-sp-abre-concurso-publico-para-professor-titular-em-ciencia-da-computacao": "2027-01-15",
   "usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each": "2027-07-05"
  }
 }
