@@ -1974,6 +1974,31 @@
    ],
    "visto_em": "2026-12-23"
   },
+  "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
+   "orgao": "Prefeitura de Dracena",
+   "uf": "SP",
+   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
+   "vagas": "",
+   "salario_max": 1890.84,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2026-12-29",
+   "cargos_ti": [
+    "PEB II Professor de Informática Educacional"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 5,00 a R$ 8,00",
+   "prova": "7 de fevereiro de 2027",
+   "banca": "Instituto DOM",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 002"
+   ],
+   "visto_em": "2026-12-27"
+  },
   "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais",
    "orgao": "Prefeitura de Dracena",
@@ -3212,6 +3237,35 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "visto_em": "2026-12-03"
+  },
+  "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios",
+   "orgao": "Prefeitura de Torres",
+   "uf": "RS",
+   "titulo": "Prefeitura de Torres - RS abre seleção para cadastro de reserva de estagiários",
+   "vagas": "",
+   "salario_max": 1500.0,
+   "nivel": "Médio Incompleto / Técnico Incompleto / Superior Incompleto",
+   "inscricao_inicio": "2026-12-28",
+   "inscricao_fim": "2027-01-24",
+   "cargos_ti": [
+    "Estagiário de Análise e Desenvolvimento de Sistemas",
+    "Estagiário de Ciência da Computação",
+    "Estagiário de Técnico em Informática"
+   ],
+   "perfis": [
+    "dev",
+    "geral",
+    "suporte"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Centro de Integração Empresa Escola do Rio Grande do Sul (CIEE-RS)",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 394"
+   ],
+   "visto_em": "2026-12-27"
   },
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos",
@@ -4492,6 +4546,7 @@
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-38-vagas-e-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640": "2027-01-07",
+  "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": "2026-12-29",
   "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": "2027-01-05",
   "prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865": "2027-01-08",
   "prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069": "2026-12-28",
@@ -4543,6 +4598,7 @@
   "prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842": "2027-02-12",
   "prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": "2027-01-04",
   "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
+  "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": "2027-01-24",
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
   "prefeitura-de-videira-sc-abre-selecao-para-cadastro-reserva-em-diversos-cargos": "2027-01-11",
   "prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao": "2027-01-05",
