@@ -643,16 +643,16 @@
    ],
    "visto_em": "2026-12-24"
   },
-  "cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": {
-   "url": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
+  "cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": {
+   "url": "https://www.pciconcursos.com.br/noticias/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
    "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
    "uf": "PR",
-   "titulo": "CRO-PR abre concurso público com 12 vagas e salários de até R$ 14.318,45",
+   "titulo": "CRO-PR prorroga inscrições de concurso público com 12 vagas e salários de até R$ 14.318,45",
    "vagas": "12 vagas",
    "salario_max": 14318.45,
    "nivel": "Médio / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-29",
+   "inscricao_fim": "2027-01-14",
    "cargos_ti": [
     "Técnico em Informática (1 vaga)"
    ],
@@ -664,9 +664,12 @@
    "banca": "FGV",
    "site_inscricao": "conhecimento.fgv.br/concursos",
    "editais": [
-    "EDITAL Nº 01/2026"
+    "EDITAL Nº 01/2026",
+    "COMUNICADO - PRORROGAÇÃO DAS INSCRIÇÕES",
+    "EDITAL Nº 01/2026 2ª RETIFICAÇÃO",
+    "EDITAL RETIFICADO - 2ª RETIFICAÇÃO"
    ],
-   "visto_em": "2026-11-25"
+   "visto_em": "2026-12-30"
   },
   "defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil": {
    "url": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil",
@@ -2051,31 +2054,6 @@
    ],
    "visto_em": "2026-12-23"
   },
-  "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
-   "orgao": "Prefeitura de Dracena",
-   "uf": "SP",
-   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
-   "vagas": "",
-   "salario_max": 1890.84,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-29",
-   "cargos_ti": [
-    "PEB II Professor de Informática Educacional"
-   ],
-   "perfis": [
-    "docencia"
-   ],
-   "taxa": "R$ 5,00 a R$ 8,00",
-   "prova": "7 de fevereiro de 2027",
-   "banca": "Instituto DOM",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL Nº 002"
-   ],
-   "visto_em": "2026-12-27"
-  },
   "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais",
    "orgao": "Prefeitura de Dracena",
@@ -2128,6 +2106,31 @@
    ],
    "visto_em": "2026-12-03"
   },
+  "prefeitura-de-encantado-rs-abre-selecao-para-cadastro-de-reserva-de-professores": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encantado-rs-abre-selecao-para-cadastro-de-reserva-de-professores",
+   "orgao": "Prefeitura de Encantado",
+   "uf": "RS",
+   "titulo": "Prefeitura de Encantado - RS abre seleção para cadastro de reserva de professores",
+   "vagas": "",
+   "salario_max": 3842.52,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-08",
+   "cargos_ti": [
+    "Professor de Computação"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 20,00",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 03/2026"
+   ],
+   "visto_em": "2026-12-30"
+  },
   "prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva",
    "orgao": "Prefeitura de Engenheiro Coelho",
@@ -2178,16 +2181,16 @@
    ],
    "visto_em": "2026-12-10"
   },
-  "prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo",
+  "prefeitura-de-francisco-ayres-pi-retoma-processo-seletivo-com-17-vagas": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-retoma-processo-seletivo-com-17-vagas",
    "orgao": "Prefeitura de Francisco Ayres",
    "uf": "PI",
-   "titulo": "Prefeitura de Francisco Ayres - PI anuncia continuidade de processo seletivo",
-   "vagas": "15 vagas",
-   "salario_max": 2579.92,
-   "nivel": "Superior",
+   "titulo": "Prefeitura de Francisco Ayres - PI retoma processo seletivo com 17 vagas",
+   "vagas": "17 vagas",
+   "salario_max": 2969.0,
+   "nivel": "Magistério / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2027-01-09",
+   "inscricao_fim": "2027-01-11",
    "cargos_ti": [
     "Professor de Informática (1 vaga + CR)"
    ],
@@ -2195,15 +2198,16 @@
     "docencia"
    ],
    "taxa": "R$ 100,00",
-   "prova": "",
+   "prova": "24 de janeiro de 2027",
    "banca": "",
    "site_inscricao": "",
    "editais": [
     "EDITAL Nº 1/2026",
     "SUSPENSÃO - EDITAL Nº 1/2026",
-    "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO"
+    "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO",
+    "EDITAL Nº 1/2026 - 28 DE DEZEMBRO DE 2026"
    ],
-   "visto_em": "2026-12-26"
+   "visto_em": "2026-12-30"
   },
   "prefeitura-de-gramado-rs-abre-processo-seletivo-com-33-vagas-de-estagio-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-processo-seletivo-com-33-vagas-de-estagio-e-cadastro-reserva",
@@ -2403,7 +2407,7 @@
    "salario_max": 12132.37,
    "nivel": "Médio / Técnico / Superior",
    "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-29",
+   "inscricao_fim": "2027-01-07",
    "cargos_ti": [
     "Analista de Sistemas (1 vaga)"
    ],
@@ -2657,6 +2661,31 @@
    ],
    "visto_em": "2026-12-28"
   },
+  "prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade",
+   "orgao": "Prefeitura de Mandaguaçu",
+   "uf": "PR",
+   "titulo": "Prefeitura de Mandaguaçu - PR abre concurso público para todos os níveis de escolaridade",
+   "vagas": "49 vagas",
+   "salario_max": 9354.62,
+   "nivel": "Fundamental Incompleto / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-27",
+   "cargos_ti": [
+    "Técnico/Instrutor de Informática (1 vaga)"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "R$ 60,00 a R$ 100,00",
+   "prova": "21 de fevereiro de 2027",
+   "banca": "Fundação FAFIPA",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01/2026"
+   ],
+   "visto_em": "2026-12-30"
+  },
   "prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao",
    "orgao": "Prefeitura de Manicoré",
@@ -2757,34 +2786,6 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO"
    ],
    "visto_em": "2026-12-11"
-  },
-  "prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil",
-   "orgao": "Prefeitura de Paraíso",
-   "uf": "SP",
-   "titulo": "Prefeitura de Paraíso - SP retifica concurso com 53 vagas e salários de até R$ 13,9 mil",
-   "vagas": "53 vagas",
-   "salario_max": 13951.68,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-29",
-   "cargos_ti": [
-    "Técnico em Informática (1 vaga)"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "R$ 80,00 a R$ 150,00",
-   "prova": "17 de janeiro de 2027",
-   "banca": "GL Consultoria",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
-    "1ª RETIFICAÇÃO DO EDITAL NORMATIVO",
-    "2ª RETIFICAÇÃO DO EDITAL NORMATIVO",
-    "3ª RETIFICAÇÃO DO EDITAL NORMATIVO"
-   ],
-   "visto_em": "2026-12-24"
   },
   "prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
@@ -3339,6 +3340,31 @@
    ],
    "visto_em": "2026-12-28"
   },
+  "prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos",
+   "orgao": "Prefeitura de Terenos",
+   "uf": "MS",
+   "titulo": "Prefeitura de Terenos - MS abre seleção para cadastro reserva em diversos cargos",
+   "vagas": "",
+   "salario_max": 5142.58,
+   "nivel": "Fundamental / Médio / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-08",
+   "cargos_ti": [
+    "Técnico em Informática"
+   ],
+   "perfis": [
+    "suporte"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Seleção",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 001"
+   ],
+   "visto_em": "2026-12-30"
+  },
   "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios",
    "orgao": "Prefeitura de Torres",
@@ -3589,6 +3615,31 @@
     "CRONOGRAMA"
    ],
    "visto_em": "2026-12-23"
+  },
+  "semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores": {
+   "url": "https://www.pciconcursos.com.br/noticias/semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores",
+   "orgao": "SEMED - Secretaria Municipal de Educação de Altamira",
+   "uf": "PA",
+   "titulo": "SEMED de Altamira - PA abre seleção para cadastro de reserva de professores",
+   "vagas": "",
+   "salario_max": 5130.63,
+   "nivel": "Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-04",
+   "cargos_ti": [
+    "Professor de Computação"
+   ],
+   "perfis": [
+    "docencia"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL Nº 002/2026"
+   ],
+   "visto_em": "2026-12-30"
   },
   "ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude": {
    "url": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
@@ -4617,7 +4668,7 @@
   "coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692": "2027-01-11",
   "crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife": "2027-01-19",
   "crf-mg-reabre-inscricoes-de-concurso-para-profissionais-de-diversas-areas": "2027-01-17",
-  "cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": "2026-12-29",
+  "cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": "2027-01-14",
   "defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil": "2027-01-07",
   "dpdf-abre-concurso-publico-para-analista-de-apoio-a-assistencia-judiciaria": "2027-01-07",
   "dpe-am-abre-concurso-publico-com-salarios-de-ate-8006": "2027-01-04",
@@ -4672,12 +4723,13 @@
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-38-vagas-e-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491": "2027-01-18",
   "prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640": "2027-01-07",
-  "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": "2026-12-29",
   "prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": "2027-01-05",
   "prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865": "2027-01-08",
+  "prefeitura-de-encantado-rs-abre-selecao-para-cadastro-de-reserva-de-professores": "2027-01-08",
   "prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva": "2026-12-30",
   "prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior": "2027-01-08",
   "prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo": "2027-01-09",
+  "prefeitura-de-francisco-ayres-pi-retoma-processo-seletivo-com-17-vagas": "2027-01-11",
   "prefeitura-de-gramado-rs-abre-processo-seletivo-com-33-vagas-de-estagio-e-cadastro-reserva": "2027-01-20",
   "prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": "2027-01-20",
   "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": "2027-01-20",
@@ -4686,7 +4738,7 @@
   "prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis": "2026-12-30",
   "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": "2027-01-04",
   "prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva": "2027-01-03",
-  "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": "2026-12-29",
+  "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": "2027-01-07",
   "prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423": "2027-01-07",
   "prefeitura-de-itiquira-mt-abre-processo-seletivo-para-diversos-cargos-com-salarios-de-ate-6-mil": "2027-01-12",
   "prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847": "2027-02-15",
@@ -4697,12 +4749,11 @@
   "prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867": "2027-01-07",
   "prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas": "2027-01-06",
   "prefeitura-de-luiz-alves-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva": "2027-01-13",
+  "prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade": "2027-01-27",
   "prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao": "2027-01-04",
   "prefeitura-de-nova-marilandia-mt-abre-selecao-com-salarios-de-ate-7074": "2027-01-17",
   "prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979": "2027-01-04",
   "prefeitura-de-ouro-verde-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-area-da-educacao": "2026-12-30",
-  "prefeitura-de-paraiso-sp-abre-concurso-com-57-vagas-e-salarios-de-ate-13-9-mil": "2026-12-29",
-  "prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil": "2026-12-29",
   "prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva": "2027-01-21",
   "prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500": "2027-01-15",
   "prefeitura-de-patis-mg-abre-concurso-publico-com-salarios-de-ate-13500": "2026-12-30",
@@ -4726,6 +4777,7 @@
   "prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": "2027-01-04",
   "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
   "prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
+  "prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos": "2027-01-08",
   "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": "2027-01-24",
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
   "prefeitura-de-videira-sc-abre-selecao-para-cadastro-reserva-em-diversos-cargos": "2027-01-11",
@@ -4738,6 +4790,7 @@
   "scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis": "2027-01-15",
   "sead-ma-abre-concurso-publico-com-salarios-de-ate-14950": "2027-01-29",
   "seedf-df-abre-concurso-para-carreiras-de-magisterio-e-gestao-educacional": "2027-03-08",
+  "semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores": "2027-01-04",
   "ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude": "2027-03-09",
   "trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios": "2027-02-12",
   "uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais": "2027-03-04",
