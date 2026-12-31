@@ -288,6 +288,35 @@
    ],
    "visto_em": "2026-12-10"
   },
+  "camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas": {
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "orgao": "Câmara de Pires do Rio",
+   "uf": "GO",
+   "titulo": "Câmara de Pires do Rio - GO reabre inscrições de concurso público com 12 vagas",
+   "vagas": "12 vagas",
+   "salario_max": 6523.44,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-02-22",
+   "cargos_ti": [
+    "Analista de Sistemas (1 vaga)"
+   ],
+   "perfis": [
+    "dev"
+   ],
+   "taxa": "R$ 115,00 a R$ 145,00",
+   "prova": "21 de março de 2027",
+   "banca": "Câmara Municipal de Pires do Rio",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01/2026",
+    "EDITAL RETIFICADO Nº 01/2026",
+    "EDITAL COMPLEMENTAR Nº 1 - REFERENTE AO EDITAL Nº 01/2026",
+    "EDITAL COMPLEMENTAR Nº 2 - REFERENTE AO EDITAL Nº 01/2026",
+    "EDITAL DE ABERTURA Nº 01/2026 - CONSOLIDADO PELO EDITAL COMPLEMENTAR Nº 02/2026"
+   ],
+   "visto_em": "2026-12-31"
+  },
   "camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664": {
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664",
    "orgao": "Câmara de Sertãozinho",
@@ -844,6 +873,31 @@
     "EDITAL DE PROCESSO SELETIVO Nº 140/2026"
    ],
    "visto_em": "2026-12-28"
+  },
+  "hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas": {
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas",
+   "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+   "uf": "MG",
+   "titulo": "Hospital Metropolitano Odilon Behrens - MG abre processos seletivos para diferentes áreas",
+   "vagas": "",
+   "salario_max": 6091.61,
+   "nivel": "Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-10",
+   "cargos_ti": [
+    "Analista de Sistemas"
+   ],
+   "perfis": [
+    "dev"
+   ],
+   "taxa": "",
+   "prova": "",
+   "banca": "Técnico em Segurança do Trabalho",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAIS Nº 066, 068 E 069/2026 - DOM BH EDIÇÃO 7654 (PÁGINAS 52 A 59)"
+   ],
+   "visto_em": "2026-12-31"
   },
   "if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa": {
    "url": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa",
@@ -2374,11 +2428,11 @@
    ],
    "visto_em": "2026-12-05"
   },
-  "prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+  "prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
    "orgao": "Prefeitura de Gurjão",
    "uf": "PB",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
+   "titulo": "Prefeitura de Gurjão - PB retifica concurso público com 42 vagas e salários de até R$ 6.400,00",
    "vagas": "42 vagas",
    "salario_max": 6400.0,
    "nivel": "Fundamental / Médio / Técnico / Superior",
@@ -2397,9 +2451,10 @@
    "editais": [
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
     "RETIFICAÇÃO Nº 001-A/2026",
-    "EDITAL Nº 001/2026 - VERSÃO CONSOLIDADA"
+    "EDITAL Nº 001/2026 - VERSÃO CONSOLIDADA",
+    "EDITAL Nº 003/2026 - ALTERAÇÃO DA CARGA HORÁRIA DO CARGO DE ODONTÓLOGO (SUB JUDICE)"
    ],
-   "visto_em": "2026-12-21"
+   "visto_em": "2026-12-31"
   },
   "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362",
@@ -3746,6 +3801,34 @@
    ],
    "visto_em": "2026-12-23"
   },
+  "semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas": {
+   "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas",
+   "orgao": "SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação",
+   "uf": "MG",
+   "titulo": "SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - MG abrem concurso unificado com 307 vagas",
+   "vagas": "307 vagas",
+   "salario_max": 4551.1,
+   "nivel": "Médio / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-03-30",
+   "cargos_ti": [
+    "Analista Fiscal e de Regulação de Serviços Públicos, Estatística e Engenharia de Dados (1 vaga)",
+    "Analista Fiscal e de Regulação de Serviços Públicos, Ciência da Computação (2 vagas)",
+    "Gestor Ambiental, Tecnologia da Informação (2 vagas)"
+   ],
+   "perfis": [
+    "dados",
+    "geral"
+   ],
+   "taxa": "R$ 60,00 a R$ 90,00",
+   "prova": "16 de maio de 2027",
+   "banca": "",
+   "site_inscricao": "www.ibgpconcursos.com.br",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "visto_em": "2026-12-31"
+  },
   "semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores": {
    "url": "https://www.pciconcursos.com.br/noticias/semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores",
    "orgao": "SEMED - Secretaria Municipal de Educação de Altamira",
@@ -4783,9 +4866,11 @@
   }
  },
  "ignorados": {
+  "https://www.pciconcursos.com.br/noticias/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-6000": "2027-04-08",
   "https://www.pciconcursos.com.br/noticias/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina": "2027-01-03",
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva": "2027-01-15",
   "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-educacao-especial-em-remanso": "2027-01-04",
+  "https://www.pciconcursos.com.br/noticias/instituto-patris-go-abre-selecao-com-salarios-de-ate-23-mil-para-o-hmmcc": "2027-01-10",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-acorizal-mt-abre-selecoes-para-a-area-da-educacao-com-salarios-de-ate-2993": "2027-01-08",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-lucas-do-rio-verde-mt-abre-concurso-para-diversas-areas": "2027-01-20",
   "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941": "2027-01-05",
@@ -4814,6 +4899,7 @@
   "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060": "2027-01-04",
   "camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas": "2027-01-06",
   "camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561": "2027-01-11",
+  "camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas": "2027-02-22",
   "camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664": "2027-02-04",
   "cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores": "2027-01-13",
   "cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388": "2027-02-18",
@@ -4835,6 +4921,7 @@
   "dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197": "2027-01-04",
   "fiec-de-indaiatuba-sp-abre-selecao-para-professores-de-ensino-tecnico-em-diversas-areas": "2027-01-06",
   "funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste": "2027-01-05",
+  "hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas": "2027-01-10",
   "if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa": "2027-01-10",
   "if-goiano-go-abre-processo-seletivo-para-professores-de-historia-e-informatica-em-ceres": "2027-01-18",
   "if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas": "2027-02-04",
@@ -4897,6 +4984,7 @@
   "prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas": "2027-01-20",
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000": "2027-01-07",
   "prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": "2027-01-07",
+  "prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400": "2027-01-07",
   "prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362": "2027-01-04",
   "prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva": "2027-01-03",
   "prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132": "2027-01-07",
@@ -4953,6 +5041,7 @@
   "sead-ma-abre-concurso-publico-com-salarios-de-ate-14950": "2027-01-29",
   "secretaria-municipal-de-educacao-de-dom-expedito-lopes-pi-reabre-selecao-com-34-vagas": "2027-01-08",
   "seedf-df-abre-concurso-para-carreiras-de-magisterio-e-gestao-educacional": "2027-03-08",
+  "semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas": "2027-03-30",
   "semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores": "2027-01-04",
   "ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude": "2027-03-09",
   "trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios": "2027-02-12",
@@ -4972,6 +5061,7 @@
   "ufgd-ms-abre-selecao-para-professor-substituto-com-salarios-de-ate-8-3-mil": "2027-01-15",
   "ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753": "2027-01-04",
   "ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a": "2027-01-06",
+  "ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas": "2027-03-01",
   "ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi": "2027-01-17",
   "ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior": "2027-01-10",
   "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais": "2027-01-03",
