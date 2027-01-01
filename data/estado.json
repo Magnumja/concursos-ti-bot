@@ -1,34 +1,5 @@
 {
  "concursos": {
-  "ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": {
-   "url": "https://www.pciconcursos.com.br/noticias/ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior",
-   "orgao": "ADE Sampa - Agência São Paulo de Desenvolvimento",
-   "uf": "SP",
-   "titulo": "ADE Sampa - SP mantém seleção para cadastro reserva de estagiários em 26 áreas de nível superior",
-   "vagas": "",
-   "salario_max": 1500.0,
-   "nivel": "Superior Incompleto",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-31",
-   "cargos_ti": [
-    "Estagiário de Análise e Desenvolvimento de Sistemas",
-    "Estagiário de Ciências da Computação",
-    "Estagiário de Sistemas de Informação"
-   ],
-   "perfis": [
-    "dev",
-    "geral"
-   ],
-   "taxa": "",
-   "prova": "",
-   "banca": "Centro de Integração Empresa-Escola (CIEE)",
-   "site_inscricao": "",
-   "editais": [
-    "COMUNICADO DE SELEÇÃO PARA HABILITAÇÃO",
-    "ANEXO I - EXTRATO QUADRO DE VAGAS"
-   ],
-   "visto_em": "2026-12-28"
-  },
   "anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": {
    "url": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
    "orgao": "ANPD - Agência Nacional de Proteção de Dados",
@@ -1907,31 +1878,6 @@
    ],
    "visto_em": "2026-12-22"
   },
-  "prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao",
-   "orgao": "Prefeitura de Boa Vista",
-   "uf": "RR",
-   "titulo": "Prefeitura de Boa Vista - RR abre processo seletivo com 1.835 vagas na Educação",
-   "vagas": "1835 vagas",
-   "salario_max": 5130.63,
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-31",
-   "cargos_ti": [
-    "Técnico em Informática (2 vagas)"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "",
-   "prova": "14 de janeiro de 2027",
-   "banca": "",
-   "site_inscricao": "",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
-   ],
-   "visto_em": "2026-12-25"
-  },
   "prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva",
    "orgao": "Prefeitura de Bom Jardim da Serra",
@@ -3128,6 +3074,31 @@
    ],
    "visto_em": "2026-12-10"
   },
+  "prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis": {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis",
+   "orgao": "Prefeitura de Regente Feijó",
+   "uf": "SP",
+   "titulo": "Prefeitura de Regente Feijó - SP abre concurso para formação de cadastro reserva em diversos níveis",
+   "vagas": "",
+   "salario_max": 5130.63,
+   "nivel": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricao_inicio": "",
+   "inscricao_fim": "2027-01-24",
+   "cargos_ti": [
+    "Analista de Tecnologia da Informação"
+   ],
+   "perfis": [
+    "geral"
+   ],
+   "taxa": "R$ 50,00 a R$ 80,00",
+   "prova": "14 de fevereiro de 2027",
+   "banca": "CONSESP",
+   "site_inscricao": "",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
+   ],
+   "visto_em": "2027-01-01"
+  },
   "prefeitura-de-salto-grande-sp-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salto-grande-sp-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
    "orgao": "Prefeitura de Salto Grande",
@@ -3471,33 +3442,6 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 03/2026"
    ],
    "visto_em": "2026-12-03"
-  },
-  "prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva": {
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva",
-   "orgao": "Prefeitura de Tapes",
-   "uf": "RS",
-   "titulo": "Prefeitura de Tapes - RS retifica concurso para diversos cargos e cadastro reserva",
-   "vagas": "17 vagas",
-   "salario_max": 7200.16,
-   "nivel": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior",
-   "inscricao_inicio": "",
-   "inscricao_fim": "2026-12-31",
-   "cargos_ti": [
-    "Técnico em Informática"
-   ],
-   "perfis": [
-    "suporte"
-   ],
-   "taxa": "R$ 40,00 a R$ 80,00",
-   "prova": "31 de janeiro de 2027",
-   "banca": "",
-   "site_inscricao": "www.legalleconcursos.com.br",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
-    "EDITAL DE ABERTURA E INSCRIÇÕES (CONSOLIDADO)",
-    "EDITAL DE RETIFICAÇÃO DE 15/12/2026"
-   ],
-   "visto_em": "2026-12-28"
   },
   "prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos": {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos",
@@ -4886,7 +4830,6 @@
   "https://www.pciconcursos.com.br/noticias/usp-sp-abre-tres-concursos-para-professor-doutor-na-fzea-com-remuneracao-de-16994": "2027-02-15"
  },
  "enviados": {
-  "ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": "2026-12-31",
   "anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": "2027-01-25",
   "anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726": "2027-01-25",
   "banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp": "2027-02-04",
@@ -4960,7 +4903,6 @@
   "prefeitura-de-balneario-rincao-sc-abre-concurso-para-15-vagas-e-cadastro-reserva": "2027-01-20",
   "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": "2027-01-07",
   "prefeitura-de-boa-vista-do-sul-rs-abre-processo-seletivo-para-professores": "2027-01-05",
-  "prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao": "2026-12-31",
   "prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva": "2027-01-07",
   "prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade": "2027-01-08",
   "prefeitura-de-borborema-sp-abre-concurso-com-29-vagas": "2027-01-18",
@@ -5012,6 +4954,7 @@
   "prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil": "2027-01-07",
   "prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746": "2027-01-04",
   "prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos": "2027-01-10",
+  "prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis": "2027-01-24",
   "prefeitura-de-salto-grande-sp-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva": "2027-01-11",
   "prefeitura-de-santa-barbara-de-goias-go-abre-64-vagas-na-educacao-com-salarios-de-ate-4800": "2027-01-07",
   "prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628": "2027-01-15",
@@ -5025,8 +4968,6 @@
   "prefeitura-de-sombrio-sc-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5792": "2027-01-06",
   "prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842": "2027-02-12",
   "prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": "2027-01-04",
-  "prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
-  "prefeitura-de-tapes-rs-retifica-concurso-para-diversos-cargos-e-cadastro-reserva": "2026-12-31",
   "prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos": "2027-01-08",
   "prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios": "2027-01-24",
   "prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos": "2027-01-02",
